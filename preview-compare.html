@@ -91,8 +91,9 @@
   .center { text-align: center; }
   .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 16px; }
   .cards { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px; }
-  .cards a { flex: 1 1 260px; max-width: 32%; }
-  main.mobile .cards a { max-width: 100%; flex-basis: 100%; }
+  .cards a { flex: 1 1 200px; max-width: 32%; }
+  .cards.four a { flex: 1 1 160px; max-width: 24%; }
+  main.mobile .cards a, main.mobile .cards.four a { max-width: 100%; flex-basis: 100%; }
   main.mobile table, main.mobile tbody, main.mobile tr, main.mobile td { display: block; width: 100% !important; }
   .meta-note {
     max-width: 920px;
@@ -127,54 +128,48 @@
   <section id="view-v1" class="view active">
     <p class="center"><img src="versions/v1/assets/hero.svg" width="100%" alt="Coco Hero V1"></p>
     <div class="badges">
-      <a href="versions/v1/assets/wechat-card.svg"><img src="versions/v1/assets/badge-wechat.svg" height="34" alt="微信公众号"></a>
-      <a href="mailto:308695699@qq.com"><img src="versions/v1/assets/badge-mail.svg" height="34" alt="Email"></a>
-      <a href="https://github.com/chokcoco"><img src="versions/v1/assets/badge-github.svg" height="34" alt="GitHub"></a>
-      <a href="https://juejin.cn/user/2330620350437678"><img src="versions/v1/assets/badge-juejin.svg" height="34" alt="掘金"></a>
-      <a href="https://codepen.io/Chokcoco"><img src="versions/v1/assets/badge-codepen.svg" height="34" alt="CodePen"></a>
+      <a href="versions/v1/assets/wechat-card.svg"><img src="versions/v1/assets/badge-wechat.svg" height="30" alt="微信公众号"></a>
+      <a href="mailto:308695699@qq.com"><img src="versions/v1/assets/badge-mail.svg" height="30" alt="Email"></a>
+      <a href="https://github.com/chokcoco"><img src="versions/v1/assets/badge-github.svg" height="30" alt="GitHub"></a>
+      <a href="https://juejin.cn/user/2330620350437678"><img src="versions/v1/assets/badge-juejin.svg" height="30" alt="掘金"></a>
+      <a href="https://codepen.io/Chokcoco"><img src="versions/v1/assets/badge-codepen.svg" height="30" alt="CodePen"></a>
     </div>
     <p class="center">
-      嗨，我是 <strong>Coco</strong>，曾任 <strong>Tencent、Shopee</strong> 专家工程师，前 CSS 魔法师，国服第一切图仔。<br>
-      目前专注于 <strong>AI Agent</strong> 领域，拥抱变化，用「AI」改变世界。
+      嗨，我是 <strong>Coco</strong>，曾任 <strong>Tencent、Shopee</strong> 专家工程师，前 CSS 魔法师，国服第一切图仔；目前专注于 <strong>AI Agent</strong> 领域，拥抱变化，用「AI」改变世界。
     </p>
-    <p class="center"><img src="versions/v1/assets/divider.svg" width="100%" alt=""></p>
-
-    <h3>⚡ AI Agent 全栈训练营</h3>
-    <p>我和几位大厂专家工程师一起创办了一个 <strong>AI Agent 全栈训练营</strong>。通过多个一线真实实战项目，带你从产品视角拆解需求，用全栈思维做架构设计，完成大厂内部也在落地的各类<strong>复杂 AI Agent 系统</strong>。</p>
-    <p class="center"><a href="https://cocoai.site/interview/"><img src="versions/v1/assets/agent-engine.svg" width="100%" alt="Multi-Agent Engine"></a></p>
-    <p class="center"><strong><a href="https://cocoai.site/interview/">进入训练营官网 →</a></strong> &nbsp;·&nbsp; <a href="https://mp.weixin.qq.com/s/iRhGo2kDlMSkEu3RhBDC9A">查看课程大纲与报名介绍 ↗</a></p>
-
-    <p class="center"><img src="versions/v1/assets/divider.svg" width="100%" alt=""></p>
 
     <h3>📡 Coco AI 思维实验室</h3>
     <table>
       <tr>
-        <td width="38%" align="center" style="vertical-align:middle">
-          <a href="versions/v1/assets/wechat-card.svg"><img src="versions/v1/assets/wechat-card.svg" width="240" alt="微信扫码关注"></a>
+        <td width="34%" align="center" style="vertical-align:middle">
+          <a href="versions/v1/assets/wechat-card.svg"><img src="versions/v1/assets/wechat-card.svg" width="248" alt="微信扫码关注"></a>
         </td>
-        <td width="62%">
-          <p>我的技术公众号，持续输出 <strong>AI 前沿洞察</strong>、<strong>Agent 工程编程技巧</strong>与<strong>顶级前端动效实战</strong>。</p>
-          <p><strong>最近五篇精选文章</strong></p>
+        <td width="66%" style="vertical-align:middle">
+          <p style="border-left:3px solid var(--border);padding-left:12px;color:var(--muted)">我的技术公众号，持续拆解 <strong>AI 前沿洞察</strong> · <strong>Agent 工程实战</strong> · <strong>顶级前端动效</strong>。</p>
+          <p><strong>🔥 最近五篇精选文章</strong></p>
           <ul>
-            <li><a href="https://mp.weixin.qq.com/s/RCRZdNed-Ma-yLtBxxMlSA">告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践</a></li>
-            <li><a href="https://mp.weixin.qq.com/s/4TqUfATRXu_wi4OGVaxl1w">写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付</a></li>
-            <li><a href="https://mp.weixin.qq.com/s/web5YITt2JxL8B43HQNwSg">Gemini 4 实测一周：它甚至比你更懂你自己想干嘛</a></li>
-            <li><a href="https://mp.weixin.qq.com/s/_g1YJ0u9b1wFIEqiWIFFDQ">体验了下 Workbuddy，竟然意外的好用</a></li>
-            <li><a href="https://mp.weixin.qq.com/s/wqVDgKF8laHUfAIW3VIKmg">从“编排控制”到“持续交付”：AI Agent 的量化、测评与自迭代闭环</a></li>
+            <li><code>01</code> <a href="https://mp.weixin.qq.com/s/RCRZdNed-Ma-yLtBxxMlSA">告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践</a></li>
+            <li><code>02</code> <a href="https://mp.weixin.qq.com/s/4TqUfATRXu_wi4OGVaxl1w">写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付</a></li>
+            <li><code>03</code> <a href="https://mp.weixin.qq.com/s/web5YITt2JxL8B43HQNwSg">Gemini 4 实测一周：它甚至比你更懂你自己想干嘛</a></li>
+            <li><code>04</code> <a href="https://mp.weixin.qq.com/s/_g1YJ0u9b1wFIEqiWIFFDQ">体验了下 Workbuddy，竟然意外的好用</a></li>
+            <li><code>05</code> <a href="https://mp.weixin.qq.com/s/wqVDgKF8laHUfAIW3VIKmg">从“编排控制”到“持续交付”：AI Agent 的量化、测评与自迭代闭环</a></li>
           </ul>
         </td>
       </tr>
     </table>
 
-    <p class="center"><img src="versions/v1/assets/divider.svg" width="100%" alt=""></p>
+    <h3>⚡ AI Agent 全栈训练营</h3>
+    <p>我和几位大厂专家工程师一起创办了一个 <strong>AI Agent 全栈训练营</strong>。通过多个一线实战项目，带你从产品视角拆解需求，用全栈思维做架构设计，完成大厂内部也在落地的各类<strong>复杂 AI Agent 系统</strong>。</p>
+    <p class="center"><a href="https://cocoai.site/interview/"><img src="versions/v1/assets/agent-engine.svg" width="100%" alt="Multi-Agent Engine"></a></p>
+    <p class="center"><strong><a href="https://cocoai.site/interview/">进入训练营官网 →</a></strong> &nbsp;·&nbsp; <a href="https://mp.weixin.qq.com/s/iRhGo2kDlMSkEu3RhBDC9A">查看课程大纲与报名介绍 ↗</a></p>
 
     <h3>🧩 开源作品与技术著作</h3>
-    <div class="cards">
+    <div class="cards four">
       <a href="https://github.com/chokcoco/coco-skill-hub"><img src="versions/v1/assets/card-skills.svg" width="100%" alt="coco-skill-hub"></a>
       <a href="https://github.com/chokcoco/iCSS"><img src="versions/v1/assets/card-icss.svg" width="100%" alt="iCSS"></a>
       <a href="https://github.com/chokcoco/CSS-Inspiration"><img src="versions/v1/assets/card-inspiration.svg" width="100%" alt="CSS Inspiration"></a>
+      <a href="https://s.juejin.cn/ds/yNAG9tt/"><img src="versions/v1/assets/card-book.svg" width="100%" alt="CSS 技术揭秘与实战通关"></a>
     </div>
-    <p class="center"><a href="https://s.juejin.cn/ds/yNAG9tt/"><img src="versions/v1/assets/book-banner.svg" width="100%" alt="CSS 技术揭秘与实战通关"></a></p>
   </section>
 
   <!-- VERSION B -->

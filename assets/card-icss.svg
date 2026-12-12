@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 220" width="310" height="220">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 168" width="230" height="168">
   <title>iCSS · CSS 技巧与原理</title>
   <defs>
-    <radialGradient id="g2" cx="50%" cy="34%" r="58%">
+    <radialGradient id="g2" cx="50%" cy="34%" r="60%">
       <stop offset="0%" stop-color="#22F5D6" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#05090E" stop-opacity="0"/>
     </radialGradient>
@@ -9,35 +9,30 @@
   <style>
     .mono { font-family: 'SF Mono', ui-monospace, Menlo, monospace; }
     .sans { font-family: 'SF Pro Display', -apple-system, 'PingFang SC', sans-serif; }
-    @keyframes lev1 { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-9px); } }
-    @keyframes lev2 { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
-    @keyframes lev3 { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(4px); } }
+    @keyframes lev1 { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes lev2 { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    @keyframes lev3 { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(3px); } }
     @media (prefers-reduced-motion: no-preference) {
-      .l1 { animation: lev1 3.4s ease-in-out infinite; }
-      .l2 { animation: lev2 3.4s ease-in-out -0.6s infinite; }
-      .l3 { animation: lev3 3.4s ease-in-out -1.2s infinite; }
+      .l1 { animation: lev1 3.2s ease-in-out infinite; }
+      .l2 { animation: lev2 3.2s ease-in-out -0.6s infinite; }
+      .l3 { animation: lev3 3.2s ease-in-out -1.2s infinite; }
     }
   </style>
-  <rect width="310" height="220" rx="16" fill="#060D14"/>
-  <rect width="310" height="220" rx="16" fill="url(#g2)"/>
-  <rect x="0.75" y="0.75" width="308.5" height="218.5" rx="15.5" fill="none" stroke="#22F5D6" stroke-opacity="0.38" stroke-width="1.3"/>
-  <text x="18" y="24" class="mono" font-size="9.5" fill="#22F5D6" opacity="0.85">OSS.02 // CSS</text>
-  <path d="M 278 18 h 12 v 12 m 0 -12 l -13 13" stroke="#22F5D6" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <rect width="230" height="168" rx="14" fill="#060D14"/>
+  <rect width="230" height="168" rx="14" fill="url(#g2)"/>
+  <rect x="0.75" y="0.75" width="228.5" height="166.5" rx="13.5" fill="none" stroke="#22F5D6" stroke-opacity="0.52" stroke-width="1.3"/>
+  <text x="14" y="21" class="mono" font-size="9" fill="#22F5D6" opacity="0.9">OSS.02 // CSS</text>
+  <path d="M 204 14 h 10 v 10 m 0 -10 l -11 11" stroke="#22F5D6" stroke-width="1.8" fill="none" stroke-linecap="round"/>
 
-  <!-- 3D Isometric Stacked Layers -->
-  <g transform="translate(155, 78)" stroke-linejoin="round">
-    <g class="l3">
-      <polygon points="0,-24 58,0 0,24 -58,0" transform="translate(0, 22)" fill="#08242E" stroke="#22F5D6" stroke-opacity="0.45" stroke-width="1.5"/>
-    </g>
-    <g class="l2">
-      <polygon points="0,-24 58,0 0,24 -58,0" transform="translate(0, 4)" fill="#0A3340" fill-opacity="0.8" stroke="#22F5D6" stroke-opacity="0.75" stroke-width="1.6"/>
-    </g>
+  <g transform="translate(115, 64)" stroke-linejoin="round">
+    <g class="l3"><polygon points="0,-19 46,0 0,19 -46,0" transform="translate(0, 16)" fill="#08242E" stroke="#22F5D6" stroke-opacity="0.45" stroke-width="1.3"/></g>
+    <g class="l2"><polygon points="0,-19 46,0 0,19 -46,0" transform="translate(0, 3)" fill="#0A3340" fill-opacity="0.82" stroke="#22F5D6" stroke-opacity="0.8" stroke-width="1.4"/></g>
     <g class="l1">
-      <polygon points="0,-24 58,0 0,24 -58,0" transform="translate(0, -14)" fill="#0F4654" fill-opacity="0.75" stroke="#C8FF3D" stroke-width="1.8"/>
-      <text x="0" y="-10" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#C8FF3D">&lt;CSS/&gt;</text>
+      <polygon points="0,-19 46,0 0,19 -46,0" transform="translate(0, -10)" fill="#0F4654" fill-opacity="0.78" stroke="#C8FF3D" stroke-width="1.6"/>
+      <text x="0" y="-7" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#C8FF3D">&lt;CSS/&gt;</text>
     </g>
   </g>
 
-  <text x="155" y="160" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#F2F8FC">iCSS</text>
-  <text x="155" y="186" text-anchor="middle" class="sans" font-size="13.5" fill="#9BBBC5">深入剖析 CSS 技巧、布局与渲染原理</text>
+  <text x="115" y="124" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#F2F8FC">iCSS</text>
+  <text x="115" y="146" text-anchor="middle" class="sans" font-size="11.5" fill="#9BBBC5">深入剖析 CSS 技巧与原理</text>
 </svg>

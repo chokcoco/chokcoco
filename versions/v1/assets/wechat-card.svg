@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 410" width="360" height="410">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 366" width="330" height="366">
   <title>微信扫码关注 · Coco AI思维实验室</title>
   <defs>
-    <radialGradient id="wc-bg" cx="50%" cy="35%" r="70%">
-      <stop offset="0%" stop-color="#0E303A"/>
+    <radialGradient id="wc-bg" cx="50%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#113A45"/>
+      <stop offset="60%" stop-color="#071720"/>
       <stop offset="100%" stop-color="#05090E"/>
     </radialGradient>
     <linearGradient id="qr-ink" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -12,11 +13,14 @@
     </linearGradient>
     <linearGradient id="laser-beam" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#22F5D6" stop-opacity="0"/>
-      <stop offset="75%" stop-color="#22F5D6" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#C8FF3D" stop-opacity="0.85"/>
+      <stop offset="74%" stop-color="#22F5D6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C8FF3D" stop-opacity="0.88"/>
     </linearGradient>
+    <pattern id="wc-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#5BC8D4" opacity="0.2"/>
+    </pattern>
     <clipPath id="qr-win">
-      <rect x="48" y="54" width="264" height="264" rx="16"/>
+      <rect x="29" y="24" width="272" height="272" rx="16"/>
     </clipPath>
     <g id="finder">
       <rect width="70" height="70" rx="16"/>
@@ -27,34 +31,33 @@
   <style>
     .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace; }
     .sans { font-family: 'SF Pro Display', -apple-system, 'PingFang SC', sans-serif; }
-    @keyframes reticlePulse { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
-    @keyframes dotBlink { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @keyframes reticlePulse { 0%,100% { opacity: 0.5; } 50% { opacity: 1; } }
+    @keyframes eq { 0%,100% { transform: scaleY(0.4); } 50% { transform: scaleY(1); } }
     @media (prefers-reduced-motion: no-preference) {
       .reticle { animation: reticlePulse 2.4s ease-in-out infinite; }
-      .blink { animation: dotBlink 1.5s ease-in-out infinite; }
+      .e1 { transform-origin: center; animation: eq 1.4s ease-in-out infinite; }
+      .e2 { transform-origin: center; animation: eq 1.4s ease-in-out -0.45s infinite; }
+      .e3 { transform-origin: center; animation: eq 1.4s ease-in-out -0.9s infinite; }
     }
   </style>
 
-  <rect width="360" height="410" rx="18" fill="url(#wc-bg)"/>
-  <rect x="0.75" y="0.75" width="358.5" height="408.5" rx="17.5" fill="none" stroke="#22F5D6" stroke-opacity="0.4" stroke-width="1.4"/>
+  <rect width="330" height="366" rx="18" fill="url(#wc-bg)"/>
+  <rect width="330" height="366" rx="18" fill="url(#wc-dots)"/>
+  <rect x="0.75" y="0.75" width="328.5" height="364.5" rx="17.5" fill="none" stroke="#22F5D6" stroke-opacity="0.52" stroke-width="1.4"/>
 
-  <!-- Top Scanner Header -->
-  <circle cx="28" cy="27" r="3.5" fill="#C8FF3D" class="blink"/>
-  <text x="40" y="31" class="mono" font-size="10.5" fill="#8AECE0" letter-spacing="1.6">SCANNER.READY // WECHAT</text>
-
-  <!-- Corner Targeting Reticles -->
-  <g stroke="#C8FF3D" stroke-width="2.4" fill="none" stroke-linecap="round" class="reticle">
-    <path d="M 38 72 V 44 H 66"/>
-    <path d="M 322 72 V 44 H 294"/>
-    <path d="M 38 300 V 328 H 66"/>
-    <path d="M 322 300 V 328 H 294"/>
+  <!-- Precision Corner Targeting Reticles -->
+  <g stroke="#C8FF3D" stroke-width="2.5" fill="none" stroke-linecap="round" class="reticle">
+    <path d="M 19 46 V 16 H 49"/>
+    <path d="M 311 46 V 16 H 281"/>
+    <path d="M 19 274 V 304 H 49"/>
+    <path d="M 311 274 V 304 H 281"/>
   </g>
 
-  <!-- High-Contrast White QR Plate (100% Scannable) -->
-  <rect x="48" y="54" width="264" height="264" rx="16" fill="#FFFFFF"/>
+  <!-- Large High-Contrast White QR Plate (272x272) -->
+  <rect x="29" y="24" width="272" height="272" rx="16" fill="#FFFFFF"/>
 
-  <!-- Embedded Exact QR Matrix scaled from 450x450 to 264x264 -->
-  <g transform="translate(48, 54) scale(0.58667)">
+  <!-- Embedded Exact QR Matrix scaled from 450x450 to 272x272 -->
+  <g transform="translate(29, 24) scale(0.60444)">
     <use href="#finder" x="40" y="40" fill="#07313D"/>
     <use href="#finder" x="340" y="40" fill="#094D4D"/>
     <use href="#finder" x="40" y="340" fill="#07313D"/>
@@ -931,20 +934,24 @@ M405 375h.1
 M405 375v10
 M405 385h.1
 M405 405h.1"/>
-    <!-- Center Brand Mark (Replaced purple-pink with obsidian + cyan + acid-lime) -->
     <rect x="186" y="186" width="78" height="78" rx="20" fill="#06141C"/>
     <circle cx="225" cy="225" r="10" fill="#C8FF3D"/>
     <path d="M241 210a22 22 0 1 0 0 30" fill="none" stroke="#22F5D6" stroke-width="9" stroke-linecap="round"/>
   </g>
 
-  <!-- Laser Scan Beam -->
+  <!-- Sweeping Cyber Laser Scan Beam -->
   <g clip-path="url(#qr-win)">
-    <rect x="48" y="20" width="264" height="44" fill="url(#laser-beam)">
-      <animate attributeName="y" values="10;320;10" dur="3.6s" repeatCount="indefinite"/>
+    <rect x="29" y="0" width="272" height="42" fill="url(#laser-beam)">
+      <animate attributeName="y" values="-10;296;-10" dur="3.4s" repeatCount="indefinite"/>
     </rect>
   </g>
 
-  <!-- Footer Label -->
-  <text x="180" y="360" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#F2F8FC">Coco AI 思维实验室</text>
-  <text x="180" y="384" text-anchor="middle" class="mono" font-size="10.5" fill="#70B9C4" letter-spacing="1.2">微信扫码关注 · AI 前沿 / AGENT / 动效</text>
+  <!-- Footer Label with Subtle Signal Bars -->
+  <g transform="translate(60, 318)" fill="#C8FF3D">
+    <rect x="0" y="2" width="2.5" height="10" rx="1" class="e1"/>
+    <rect x="5" y="0" width="2.5" height="14" rx="1" fill="#22F5D6" class="e2"/>
+    <rect x="10" y="3" width="2.5" height="8" rx="1" class="e3"/>
+  </g>
+  <text x="172" y="330" text-anchor="middle" class="sans" font-size="16.5" font-weight="700" fill="#F2F8FC">Coco AI 思维实验室</text>
+  <text x="165" y="351" text-anchor="middle" class="mono" font-size="10.2" fill="#7AC8D3" letter-spacing="1.1">微信扫码关注 · AI 前沿 / AGENT / 动效</text>
 </svg>

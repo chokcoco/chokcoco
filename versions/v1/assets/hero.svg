@@ -1,52 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 154" width="960" height="154">
   <title>Coco · AI Agent Engineer &amp; Architect · @chokcoco</title>
   <defs>
-    <radialGradient id="bg-glow" cx="78%" cy="50%" r="58%">
-      <stop offset="0%" stop-color="#103942"/>
-      <stop offset="48%" stop-color="#081A24"/>
-      <stop offset="100%" stop-color="#05090E"/>
+    <radialGradient id="bg-glow" cx="80%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#113F4A"/>
+      <stop offset="48%" stop-color="#081C26"/>
+      <stop offset="100%" stop-color="#050A10"/>
     </radialGradient>
     <radialGradient id="core-halo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#C8FF3D" stop-opacity="0.45"/>
-      <stop offset="45%" stop-color="#22F5D6" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#C8FF3D" stop-opacity="0.48"/>
+      <stop offset="48%" stop-color="#22F5D6" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#22F5D6" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="radar-sweep" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22F5D6" stop-opacity="0.38"/>
+      <stop offset="0%" stop-color="#22F5D6" stop-opacity="0.42"/>
       <stop offset="100%" stop-color="#22F5D6" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="title-sheen" x1="-60%" y1="0%" x2="0%" y2="25%">
-      <stop offset="0%" stop-color="#EBF5FA"/>
+      <stop offset="0%" stop-color="#F2F9FC"/>
       <stop offset="42%" stop-color="#FFFFFF"/>
       <stop offset="50%" stop-color="#C8FF3D"/>
       <stop offset="58%" stop-color="#22F5D6"/>
-      <stop offset="100%" stop-color="#EBF5FA"/>
-      <animate attributeName="x1" values="-80%;140%" dur="5.5s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="0%;220%" dur="5.5s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#F2F9FC"/>
+      <animate attributeName="x1" values="-80%;140%" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;220%" dur="5.2s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="scan-line" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#22F5D6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#22F5D6" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#22F5D6" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#22F5D6" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22F5D6" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#17303C" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#C8FF3D" stop-opacity="0.5"/>
+      <stop offset="0%" stop-color="#22F5D6" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#1A3B48" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#C8FF3D" stop-opacity="0.7"/>
     </linearGradient>
-    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#5BC8D4" opacity="0.22"/>
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#5BC8D4" opacity="0.24"/>
     </pattern>
     <filter id="glow-sm" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="frame-clip">
-      <rect width="960" height="290" rx="18"/>
+      <rect width="960" height="154" rx="14"/>
     </clipPath>
-    <path id="orbit-p1" d="M -96,0 A 96,34 0 1,0 96,0 A 96,34 0 1,0 -96,0"/>
-    <path id="orbit-p2" d="M -84,0 A 84,30 0 1,0 84,0 A 84,30 0 1,0 -84,0"/>
-    <path id="orbit-p3" d="M -70,0 A 70,26 0 1,0 70,0 A 70,26 0 1,0 -70,0"/>
+    <path id="orbit-p1" d="M -56,0 A 56,20 0 1,0 56,0 A 56,20 0 1,0 -56,0"/>
+    <path id="orbit-p2" d="M -48,0 A 48,17 0 1,0 48,0 A 48,17 0 1,0 -48,0"/>
+    <path id="orbit-p3" d="M -40,0 A 40,14 0 1,0 40,0 A 40,14 0 1,0 -40,0"/>
   </defs>
   <style>
     .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
@@ -55,216 +55,163 @@
     @keyframes spinCCW { to { transform: rotate(-360deg); } }
     @keyframes pingOut {
       0% { transform: scale(0.55); opacity: 0.9; }
-      100% { transform: scale(2.1); opacity: 0; }
+      100% { transform: scale(2.0); opacity: 0; }
     }
-    @keyframes dashFlow { to { stroke-dashoffset: -240; } }
+    @keyframes dashFlow { to { stroke-dashoffset: -180; } }
     @keyframes pulseDot { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
     @keyframes eqBar { 0%,100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
-    @keyframes waveSlide { to { stroke-dashoffset: -120; } }
     @keyframes starPulse { 0%,100% { transform: scale(0.92) rotate(0deg); } 50% { transform: scale(1.08) rotate(12deg); } }
     @media (prefers-reduced-motion: no-preference) {
-      .cw-slow { animation: spinCW 42s linear infinite; }
-      .cw-radar { animation: spinCW 6.5s linear infinite; }
-      .ccw-mid { animation: spinCCW 16s linear infinite; }
-      .ping { animation: pingOut 3.2s ease-out infinite; }
-      .ping2 { animation: pingOut 3.2s ease-out 1.6s infinite; }
-      .dash { animation: dashFlow 9s linear infinite; }
+      .cw-slow { animation: spinCW 38s linear infinite; }
+      .cw-radar { animation: spinCW 6s linear infinite; }
+      .ccw-mid { animation: spinCCW 14s linear infinite; }
+      .ping { animation: pingOut 3s ease-out infinite; }
+      .ping2 { animation: pingOut 3s ease-out 1.5s infinite; }
+      .dash { animation: dashFlow 8s linear infinite; }
       .live-dot { animation: pulseDot 1.6s ease-in-out infinite; }
-      .eq1 { transform-origin: 50% 100%; animation: eqBar 1.3s ease-in-out infinite; }
-      .eq2 { transform-origin: 50% 100%; animation: eqBar 1.3s ease-in-out -0.4s infinite; }
-      .eq3 { transform-origin: 50% 100%; animation: eqBar 1.3s ease-in-out -0.8s infinite; }
-      .wave-pulse { animation: waveSlide 2.6s linear infinite; }
-      .star-core { animation: starPulse 3.6s ease-in-out infinite; }
+      .eq1 { transform-origin: 50% 100%; animation: eqBar 1.2s ease-in-out infinite; }
+      .eq2 { transform-origin: 50% 100%; animation: eqBar 1.2s ease-in-out -0.4s infinite; }
+      .eq3 { transform-origin: 50% 100%; animation: eqBar 1.2s ease-in-out -0.8s infinite; }
+      .star-core { animation: starPulse 3.4s ease-in-out infinite; }
     }
   </style>
 
   <g clip-path="url(#frame-clip)">
-    <!-- Backdrop -->
-    <rect width="960" height="290" fill="url(#bg-glow)"/>
-    <rect x="440" y="0" width="520" height="290" fill="url(#dot-grid)"/>
+    <rect width="960" height="154" fill="url(#bg-glow)"/>
+    <rect x="460" y="0" width="500" height="154" fill="url(#dot-grid)"/>
     <!-- Subtle vertical scan sweep -->
-    <rect x="0" y="-70" width="960" height="70" fill="url(#scan-line)">
-      <animate attributeName="y" values="-70;300" dur="7s" repeatCount="indefinite"/>
+    <rect x="0" y="-44" width="960" height="44" fill="url(#scan-line)">
+      <animate attributeName="y" values="-44;164" dur="6.2s" repeatCount="indefinite"/>
     </rect>
-    <!-- Fine structural HUD lines -->
-    <path d="M 42 54 H 540 M 42 232 H 540" stroke="#22F5D6" stroke-opacity="0.16" stroke-width="1"/>
-    <path d="M 575 24 V 266" stroke="#22F5D6" stroke-opacity="0.12" stroke-dasharray="3 6"/>
+    <path d="M 38 38 H 560" stroke="#22F5D6" stroke-opacity="0.18" stroke-width="1"/>
+    <path d="M 600 16 V 138" stroke="#22F5D6" stroke-opacity="0.14" stroke-dasharray="3 5"/>
 
-    <!-- LEFT: Identity & Telemetry -->
+    <!-- LEFT: Compact Identity -->
     <g>
-      <!-- Top status bar -->
-      <circle cx="48" cy="34" r="4" fill="#C8FF3D" class="live-dot" filter="url(#glow-sm)"/>
-      <text x="62" y="38" class="mono" font-size="11.5" fill="#7EDCD6" letter-spacing="2.2">SYS.ONLINE // CHOKCOCO // AGENT_ARCHITECT</text>
-      <!-- Mini equalizer -->
-      <g transform="translate(495, 25)" fill="#C8FF3D">
-        <rect x="0" y="0" width="3" height="14" rx="1.5" class="eq1"/>
-        <rect x="6" y="0" width="3" height="14" rx="1.5" fill="#22F5D6" class="eq2"/>
-        <rect x="12" y="0" width="3" height="14" rx="1.5" class="eq3"/>
+      <circle cx="44" cy="24" r="3.6" fill="#C8FF3D" class="live-dot" filter="url(#glow-sm)"/>
+      <text x="56" y="27.5" class="mono" font-size="11" fill="#8CEAE0" letter-spacing="2">SYS.ONLINE // CHOKCOCO // AI_AGENT_ARCHITECT</text>
+      <g transform="translate(534, 16)" fill="#C8FF3D">
+        <rect x="0" y="0" width="3" height="13" rx="1.5" class="eq1"/>
+        <rect x="6" y="0" width="3" height="13" rx="1.5" fill="#22F5D6" class="eq2"/>
+        <rect x="12" y="0" width="3" height="13" rx="1.5" class="eq3"/>
       </g>
 
-      <!-- Hero Title -->
-      <text x="40" y="148" class="sans" font-size="104" font-weight="800" letter-spacing="-4.5" fill="url(#title-sheen)">Coco<tspan fill="#C8FF3D">.</tspan></text>
-
-      <!-- Subtitle -->
-      <text x="44" y="182" class="sans" font-size="21" font-weight="500" fill="#CFE6EE" letter-spacing="0.2">AI Agent 架构师 · 前 CSS 魔法师 · 国服第一切图仔</text>
-
-      <!-- Spec Pills -->
-      <g transform="translate(44, 198)" class="mono" font-size="10.5">
-        <rect x="0" y="0" width="142" height="22" rx="4" fill="#0B222C" stroke="#22F5D6" stroke-opacity="0.4"/>
-        <text x="71" y="14.5" text-anchor="middle" fill="#7EEFE1" letter-spacing="0.8">EX-TENCENT · SHOPEE</text>
-
-        <rect x="152" y="0" width="132" height="22" rx="4" fill="#12281A" stroke="#C8FF3D" stroke-opacity="0.45"/>
-        <text x="218" y="14.5" text-anchor="middle" fill="#D5FF66" letter-spacing="0.8">MULTI-AGENT LAB</text>
-
-        <rect x="294" y="0" width="126" height="22" rx="4" fill="#0B222C" stroke="#56B8FF" stroke-opacity="0.4"/>
-        <text x="357" y="14.5" text-anchor="middle" fill="#8CD0FF" letter-spacing="0.8">MOTION &amp; UI CRAFT</text>
-      </g>
-
-      <!-- Live Oscilloscope Telemetry -->
-      <path d="M44,256.0 L52,257.0 L60,257.8 L68,258.2 L76,258.1 L84,257.6 L92,256.8 L100,255.8 L108,254.9 L116,254.1 L124,253.8 L132,253.9 L140,254.5 L148,255.4 L156,256.4 L164,257.3 L172,258.0 L180,258.2 L188,258.0 L196,257.4 L204,256.5 L212,250.0 L220,242.2 L228,254.5 L236,265.3 L244,262.2 L252,254.8 L260,255.7 L268,256.7 L276,257.6 L284,258.1 L292,258.2 L300,257.8 L308,257.1 L316,256.1 L324,255.1 L332,254.3 L340,253.9 L348,253.9 L356,254.3 L364,255.1 L372,256.1 L380,257.1 L388,257.8 L396,252.4 L404,245.0 L412,253.6 L420,256.7 L428,255.7 L436,254.8 L444,254.1 L452,253.8 L460,254.0 L468,254.6 L476,255.5 L484,256.5 L492,257.4 L500,258.0 L508,258.2 L516,257.9 L524,257.3" fill="none" stroke="#184752" stroke-width="1.5"/>
-      <path d="M44,256.0 L52,257.0 L60,257.8 L68,258.2 L76,258.1 L84,257.6 L92,256.8 L100,255.8 L108,254.9 L116,254.1 L124,253.8 L132,253.9 L140,254.5 L148,255.4 L156,256.4 L164,257.3 L172,258.0 L180,258.2 L188,258.0 L196,257.4 L204,256.5 L212,250.0 L220,242.2 L228,254.5 L236,265.3 L244,262.2 L252,254.8 L260,255.7 L268,256.7 L276,257.6 L284,258.1 L292,258.2 L300,257.8 L308,257.1 L316,256.1 L324,255.1 L332,254.3 L340,253.9 L348,253.9 L356,254.3 L364,255.1 L372,256.1 L380,257.1 L388,257.8 L396,252.4 L404,245.0 L412,253.6 L420,256.7 L428,255.7 L436,254.8 L444,254.1 L452,253.8 L460,254.0 L468,254.6 L476,255.5 L484,256.5 L492,257.4 L500,258.0 L508,258.2 L516,257.9 L524,257.3" fill="none" stroke="#22F5D6" stroke-width="2" stroke-dasharray="36 84" class="wave-pulse" filter="url(#glow-sm)"/>
-      <text x="44" y="274" class="mono" font-size="9.5" fill="#4E838F" letter-spacing="1.6">SIGNAL // EMBRACING CHANGE · BUILDING THE FUTURE WITH AI AGENTS</text>
+      <text x="36" y="106" class="sans" font-size="74" font-weight="800" letter-spacing="-3" fill="url(#title-sheen)">Coco<tspan fill="#C8FF3D">.</tspan></text>
+      <text x="38" y="135" class="sans" font-size="17.5" font-weight="500" fill="#D4ECF4" letter-spacing="0.2">AI Agent 架构师 · 前 CSS 魔法师 · 国服第一切图仔</text>
     </g>
 
-    <!-- RIGHT: Holographic Quantum Core & Radar HUD -->
-    <g transform="translate(765, 145)">
-      <!-- Ambient halo -->
-      <circle r="138" fill="url(#core-halo)"/>
+    <!-- RIGHT: Compact Holographic Quantum Core & Radar HUD -->
+    <g transform="translate(788, 77)">
+      <circle r="76" fill="url(#core-halo)"/>
 
       <!-- Corner HUD brackets -->
-      <g stroke="#22F5D6" stroke-opacity="0.45" stroke-width="1.5" fill="none">
-        <path d="M -140 -106 V -118 H -126"/>
-        <path d="M 140 -106 V -118 H 126"/>
-        <path d="M -140 106 V 118 H -126"/>
-        <path d="M 140 106 V 118 H 126"/>
+      <g stroke="#22F5D6" stroke-opacity="0.5" stroke-width="1.4" fill="none">
+        <path d="M -126 -54 V -63 H -114"/>
+        <path d="M 126 -54 V -63 H 114"/>
+        <path d="M -126 54 V 63 H -114"/>
+        <path d="M 126 54 V 63 H 114"/>
       </g>
-      <text x="-134" y="-102" class="mono" font-size="8.5" fill="#5BA6B0">RADAR.01</text>
-      <text x="134" y="110" text-anchor="end" class="mono" font-size="8.5" fill="#C8FF3D">CORE 99.8%</text>
+      <text x="-120" y="-49" class="mono" font-size="8.5" fill="#6BBAC4">RADAR.01</text>
+      <text x="120" y="57" text-anchor="end" class="mono" font-size="8.5" fill="#C8FF3D">CORE 99.8%</text>
 
-      <!-- Outer graduated compass ticks (rotating CW) -->
       <g class="cw-slow">
-        <line x1="104.0" y1="0.0" x2="117.0" y2="0.0" stroke="#C8FF3D" stroke-width="1.6" opacity="0.85"/>
-        <line x1="110.6" y1="9.7" x2="116.6" y2="10.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="109.3" y1="19.3" x2="115.2" y2="20.3" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="104.3" y1="28.0" x2="113.0" y2="30.3" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="104.3" y1="38.0" x2="109.9" y2="40.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="100.6" y1="46.9" x2="106.0" y2="49.4" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="90.1" y1="52.0" x2="101.3" y2="58.5" stroke="#22F5D6" stroke-width="1.6" opacity="0.85"/>
-        <line x1="90.9" y1="63.7" x2="95.8" y2="67.1" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="85.0" y1="71.3" x2="89.6" y2="75.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="76.4" y1="76.4" x2="82.7" y2="82.7" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="71.3" y1="85.0" x2="75.2" y2="89.6" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="63.7" y1="90.9" x2="67.1" y2="95.8" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="52.0" y1="90.1" x2="58.5" y2="101.3" stroke="#22F5D6" stroke-width="1.6" opacity="0.85"/>
-        <line x1="46.9" y1="100.6" x2="49.4" y2="106.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="38.0" y1="104.3" x2="40.0" y2="109.9" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="28.0" y1="104.3" x2="30.3" y2="113.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="19.3" y1="109.3" x2="20.3" y2="115.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="9.7" y1="110.6" x2="10.2" y2="116.6" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="0.0" y1="104.0" x2="0.0" y2="117.0" stroke="#C8FF3D" stroke-width="1.6" opacity="0.85"/>
-        <line x1="-9.7" y1="110.6" x2="-10.2" y2="116.6" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-19.3" y1="109.3" x2="-20.3" y2="115.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-28.0" y1="104.3" x2="-30.3" y2="113.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-38.0" y1="104.3" x2="-40.0" y2="109.9" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-46.9" y1="100.6" x2="-49.4" y2="106.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-52.0" y1="90.1" x2="-58.5" y2="101.3" stroke="#22F5D6" stroke-width="1.6" opacity="0.85"/>
-        <line x1="-63.7" y1="90.9" x2="-67.1" y2="95.8" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-71.3" y1="85.0" x2="-75.2" y2="89.6" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-76.4" y1="76.4" x2="-82.7" y2="82.7" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-85.0" y1="71.3" x2="-89.6" y2="75.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-90.9" y1="63.7" x2="-95.8" y2="67.1" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-90.1" y1="52.0" x2="-101.3" y2="58.5" stroke="#22F5D6" stroke-width="1.6" opacity="0.85"/>
-        <line x1="-100.6" y1="46.9" x2="-106.0" y2="49.4" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-104.3" y1="38.0" x2="-109.9" y2="40.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-104.3" y1="28.0" x2="-113.0" y2="30.3" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-109.3" y1="19.3" x2="-115.2" y2="20.3" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-110.6" y1="9.7" x2="-116.6" y2="10.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-104.0" y1="0.0" x2="-117.0" y2="0.0" stroke="#C8FF3D" stroke-width="1.6" opacity="0.85"/>
-        <line x1="-110.6" y1="-9.7" x2="-116.6" y2="-10.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-109.3" y1="-19.3" x2="-115.2" y2="-20.3" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-104.3" y1="-28.0" x2="-113.0" y2="-30.3" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-104.3" y1="-38.0" x2="-109.9" y2="-40.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-100.6" y1="-46.9" x2="-106.0" y2="-49.4" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-90.1" y1="-52.0" x2="-101.3" y2="-58.5" stroke="#22F5D6" stroke-width="1.6" opacity="0.85"/>
-        <line x1="-90.9" y1="-63.7" x2="-95.8" y2="-67.1" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-85.0" y1="-71.3" x2="-89.6" y2="-75.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-76.4" y1="-76.4" x2="-82.7" y2="-82.7" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-71.3" y1="-85.0" x2="-75.2" y2="-89.6" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-63.7" y1="-90.9" x2="-67.1" y2="-95.8" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-52.0" y1="-90.1" x2="-58.5" y2="-101.3" stroke="#22F5D6" stroke-width="1.6" opacity="0.85"/>
-        <line x1="-46.9" y1="-100.6" x2="-49.4" y2="-106.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-38.0" y1="-104.3" x2="-40.0" y2="-109.9" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-28.0" y1="-104.3" x2="-30.3" y2="-113.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-19.3" y1="-109.3" x2="-20.3" y2="-115.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-9.7" y1="-110.6" x2="-10.2" y2="-116.6" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="-0.0" y1="-104.0" x2="-0.0" y2="-117.0" stroke="#C8FF3D" stroke-width="1.6" opacity="0.85"/>
-        <line x1="9.7" y1="-110.6" x2="10.2" y2="-116.6" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="19.3" y1="-109.3" x2="20.3" y2="-115.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="28.0" y1="-104.3" x2="30.3" y2="-113.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="38.0" y1="-104.3" x2="40.0" y2="-109.9" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="46.9" y1="-100.6" x2="49.4" y2="-106.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="52.0" y1="-90.1" x2="58.5" y2="-101.3" stroke="#22F5D6" stroke-width="1.6" opacity="0.85"/>
-        <line x1="63.7" y1="-90.9" x2="67.1" y2="-95.8" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="71.3" y1="-85.0" x2="75.2" y2="-89.6" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="76.4" y1="-76.4" x2="82.7" y2="-82.7" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="85.0" y1="-71.3" x2="89.6" y2="-75.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="90.9" y1="-63.7" x2="95.8" y2="-67.1" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="90.1" y1="-52.0" x2="101.3" y2="-58.5" stroke="#22F5D6" stroke-width="1.6" opacity="0.85"/>
-        <line x1="100.6" y1="-46.9" x2="106.0" y2="-49.4" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="104.3" y1="-38.0" x2="109.9" y2="-40.0" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="104.3" y1="-28.0" x2="113.0" y2="-30.3" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="109.3" y1="-19.3" x2="115.2" y2="-20.3" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <line x1="110.6" y1="-9.7" x2="116.6" y2="-10.2" stroke="#22F5D6" stroke-width="1" opacity="0.35"/>
-        <circle r="122" fill="none" stroke="#22F5D6" stroke-opacity="0.22" stroke-dasharray="6 10"/>
+        <line x1="54.0" y1="0.0" x2="63.0" y2="0.0" stroke="#C8FF3D" stroke-width="1.5" opacity="0.9"/>
+        <line x1="57.7" y1="6.1" x2="62.7" y2="6.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="56.7" y1="12.1" x2="61.6" y2="13.1" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="55.2" y1="17.9" x2="59.9" y2="19.5" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="53.0" y1="23.6" x2="57.6" y2="25.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="46.8" y1="27.0" x2="54.6" y2="31.5" stroke="#22F5D6" stroke-width="1.5" opacity="0.9"/>
+        <line x1="46.9" y1="34.1" x2="51.0" y2="37.0" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="43.1" y1="38.8" x2="46.8" y2="42.2" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="38.8" y1="43.1" x2="42.2" y2="46.8" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="34.1" y1="46.9" x2="37.0" y2="51.0" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="27.0" y1="46.8" x2="31.5" y2="54.6" stroke="#22F5D6" stroke-width="1.5" opacity="0.9"/>
+        <line x1="23.6" y1="53.0" x2="25.6" y2="57.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="17.9" y1="55.2" x2="19.5" y2="59.9" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="12.1" y1="56.7" x2="13.1" y2="61.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="6.1" y1="57.7" x2="6.6" y2="62.7" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="0.0" y1="54.0" x2="0.0" y2="63.0" stroke="#C8FF3D" stroke-width="1.5" opacity="0.9"/>
+        <line x1="-6.1" y1="57.7" x2="-6.6" y2="62.7" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-12.1" y1="56.7" x2="-13.1" y2="61.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-17.9" y1="55.2" x2="-19.5" y2="59.9" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-23.6" y1="53.0" x2="-25.6" y2="57.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-27.0" y1="46.8" x2="-31.5" y2="54.6" stroke="#22F5D6" stroke-width="1.5" opacity="0.9"/>
+        <line x1="-34.1" y1="46.9" x2="-37.0" y2="51.0" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-38.8" y1="43.1" x2="-42.2" y2="46.8" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-43.1" y1="38.8" x2="-46.8" y2="42.2" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-46.9" y1="34.1" x2="-51.0" y2="37.0" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-46.8" y1="27.0" x2="-54.6" y2="31.5" stroke="#22F5D6" stroke-width="1.5" opacity="0.9"/>
+        <line x1="-53.0" y1="23.6" x2="-57.6" y2="25.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-55.2" y1="17.9" x2="-59.9" y2="19.5" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-56.7" y1="12.1" x2="-61.6" y2="13.1" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-57.7" y1="6.1" x2="-62.7" y2="6.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-54.0" y1="0.0" x2="-63.0" y2="0.0" stroke="#C8FF3D" stroke-width="1.5" opacity="0.9"/>
+        <line x1="-57.7" y1="-6.1" x2="-62.7" y2="-6.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-56.7" y1="-12.1" x2="-61.6" y2="-13.1" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-55.2" y1="-17.9" x2="-59.9" y2="-19.5" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-53.0" y1="-23.6" x2="-57.6" y2="-25.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-46.8" y1="-27.0" x2="-54.6" y2="-31.5" stroke="#22F5D6" stroke-width="1.5" opacity="0.9"/>
+        <line x1="-46.9" y1="-34.1" x2="-51.0" y2="-37.0" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-43.1" y1="-38.8" x2="-46.8" y2="-42.2" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-38.8" y1="-43.1" x2="-42.2" y2="-46.8" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-34.1" y1="-46.9" x2="-37.0" y2="-51.0" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-27.0" y1="-46.8" x2="-31.5" y2="-54.6" stroke="#22F5D6" stroke-width="1.5" opacity="0.9"/>
+        <line x1="-23.6" y1="-53.0" x2="-25.6" y2="-57.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-17.9" y1="-55.2" x2="-19.5" y2="-59.9" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-12.1" y1="-56.7" x2="-13.1" y2="-61.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-6.1" y1="-57.7" x2="-6.6" y2="-62.7" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="-0.0" y1="-54.0" x2="-0.0" y2="-63.0" stroke="#C8FF3D" stroke-width="1.5" opacity="0.9"/>
+        <line x1="6.1" y1="-57.7" x2="6.6" y2="-62.7" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="12.1" y1="-56.7" x2="13.1" y2="-61.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="17.9" y1="-55.2" x2="19.5" y2="-59.9" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="23.6" y1="-53.0" x2="25.6" y2="-57.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="27.0" y1="-46.8" x2="31.5" y2="-54.6" stroke="#22F5D6" stroke-width="1.5" opacity="0.9"/>
+        <line x1="34.1" y1="-46.9" x2="37.0" y2="-51.0" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="38.8" y1="-43.1" x2="42.2" y2="-46.8" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="43.1" y1="-38.8" x2="46.8" y2="-42.2" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="46.9" y1="-34.1" x2="51.0" y2="-37.0" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="46.8" y1="-27.0" x2="54.6" y2="-31.5" stroke="#22F5D6" stroke-width="1.5" opacity="0.9"/>
+        <line x1="53.0" y1="-23.6" x2="57.6" y2="-25.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="55.2" y1="-17.9" x2="59.9" y2="-19.5" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="56.7" y1="-12.1" x2="61.6" y2="-13.1" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <line x1="57.7" y1="-6.1" x2="62.7" y2="-6.6" stroke="#22F5D6" stroke-width="0.9" opacity="0.35"/>
+        <circle r="67" fill="none" stroke="#22F5D6" stroke-opacity="0.24" stroke-dasharray="5 8"/>
       </g>
 
-      <!-- Radar sweep sector -->
       <g class="cw-radar">
-        <path d="M 0,0 L 0,-102 A 102,102 0 0,1 88,-51 Z" fill="url(#radar-sweep)"/>
-        <line x1="0" y1="0" x2="0" y2="-102" stroke="#22F5D6" stroke-width="1.5" stroke-opacity="0.8"/>
+        <path d="M 0,0 L 0,-54 A 54,54 0 0,1 47,-27 Z" fill="url(#radar-sweep)"/>
+        <line x1="0" y1="0" x2="0" y2="-54" stroke="#22F5D6" stroke-width="1.3" stroke-opacity="0.85"/>
       </g>
 
-      <!-- 3D Perspective Orbital Rings + Kinetic Particles -->
       <g transform="rotate(-24)">
-        <use href="#orbit-p1" fill="none" stroke="#22F5D6" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="180 60" class="dash"/>
-        <circle r="3.6" fill="#C8FF3D" filter="url(#glow-sm)">
-          <animateMotion dur="4.2s" repeatCount="indefinite" rotate="auto">
-            <mpath href="#orbit-p1"/>
-          </animateMotion>
+        <use href="#orbit-p1" fill="none" stroke="#22F5D6" stroke-width="1.2" stroke-opacity="0.58" stroke-dasharray="120 45" class="dash"/>
+        <circle r="3" fill="#C8FF3D" filter="url(#glow-sm)">
+          <animateMotion dur="4s" repeatCount="indefinite"><mpath href="#orbit-p1"/></animateMotion>
         </circle>
       </g>
       <g transform="rotate(34)">
-        <use href="#orbit-p2" fill="none" stroke="#C8FF3D" stroke-width="1.2" stroke-opacity="0.5" stroke-dasharray="140 100" class="dash"/>
-        <circle r="3.2" fill="#22F5D6" filter="url(#glow-sm)">
-          <animateMotion dur="5.6s" repeatCount="indefinite" begin="-1.8s">
-            <mpath href="#orbit-p2"/>
-          </animateMotion>
+        <use href="#orbit-p2" fill="none" stroke="#C8FF3D" stroke-width="1.1" stroke-opacity="0.52" stroke-dasharray="95 65" class="dash"/>
+        <circle r="2.7" fill="#22F5D6" filter="url(#glow-sm)">
+          <animateMotion dur="5.2s" repeatCount="indefinite" begin="-1.6s"><mpath href="#orbit-p2"/></animateMotion>
         </circle>
       </g>
       <g transform="rotate(92)">
-        <use href="#orbit-p3" fill="none" stroke="#56B8FF" stroke-width="1.2" stroke-opacity="0.5"/>
-        <circle r="2.8" fill="#FFFFFF" filter="url(#glow-sm)">
-          <animateMotion dur="3.4s" repeatCount="indefinite" begin="-0.9s">
-            <mpath href="#orbit-p3"/>
-          </animateMotion>
+        <use href="#orbit-p3" fill="none" stroke="#56B8FF" stroke-width="1.1" stroke-opacity="0.5"/>
+        <circle r="2.4" fill="#FFFFFF" filter="url(#glow-sm)">
+          <animateMotion dur="3.2s" repeatCount="indefinite" begin="-0.8s"><mpath href="#orbit-p3"/></animateMotion>
         </circle>
       </g>
 
-      <!-- Counter-rotating segmented reactor ring -->
       <g class="ccw-mid">
-        <circle r="52" fill="none" stroke="#C8FF3D" stroke-width="2.2" stroke-dasharray="24 16 8 16" stroke-opacity="0.85"/>
-        <circle r="40" fill="none" stroke="#22F5D6" stroke-width="1.2" stroke-dasharray="4 6" stroke-opacity="0.6"/>
+        <circle r="30" fill="none" stroke="#C8FF3D" stroke-width="2" stroke-dasharray="15 10 5 10" stroke-opacity="0.9"/>
       </g>
 
-      <!-- Shockwave ping rings -->
-      <circle r="30" fill="none" stroke="#22F5D6" stroke-width="1.6" class="ping"/>
-      <circle r="30" fill="none" stroke="#C8FF3D" stroke-width="1.2" class="ping2"/>
+      <circle r="18" fill="none" stroke="#22F5D6" stroke-width="1.4" class="ping"/>
+      <circle r="18" fill="none" stroke="#C8FF3D" stroke-width="1.1" class="ping2"/>
 
-      <!-- Quantum Core -->
-      <circle r="24" fill="#061820" stroke="#22F5D6" stroke-width="1.5"/>
-      <path class="star-core" d="M 0,-16 Q 2,-2 16,0 Q 2,2 0,16 Q -2,2 -16,0 Q -2,-2 0,-16 Z" fill="#C8FF3D" filter="url(#glow-sm)"/>
+      <circle r="15" fill="#061820" stroke="#22F5D6" stroke-width="1.3"/>
+      <path class="star-core" d="M 0,-10 Q 1.5,-1.5 10,0 Q 1.5,1.5 0,10 Q -1.5,1.5 -10,0 Q -1.5,-1.5 0,-10 Z" fill="#C8FF3D" filter="url(#glow-sm)"/>
     </g>
   </g>
-  <!-- Crisp outer border -->
-  <rect x="0.75" y="0.75" width="958.5" height="288.5" rx="17.5" fill="none" stroke="url(#border-grad)" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="958.5" height="152.5" rx="13.5" fill="none" stroke="url(#border-grad)" stroke-width="1.5"/>
 </svg>

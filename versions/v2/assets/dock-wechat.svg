@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 36" width="156" height="36">
+  <title>公众号 · 扫码</title>
+  <rect x="0.75" y="0.75" width="154.5" height="34.5" rx="6" fill="#0D0F13" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+  <rect x="0.75" y="8" width="3" height="20" rx="1.5" fill="#FF6B1A"/>
+  <g transform="translate(12, 6)">
+    <path d="M7 11.5c0-3 2.8-5.5 6.3-5.5s6.2 2.5 6.2 5.5-2.7 5.5-6.2 5.5c-.8 0-1.6-.1-2.3-.4L8 18l.8-2.2C7.7 14.7 7 13.2 7 11.5z" fill="#FF6B1A"/>
+  </g>
+  <text x="44" y="22.5" font-family="'SF Mono', 'PingFang SC', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#E8EEF5" letter-spacing="0.6">公众号 · 扫码</text>
+</svg>

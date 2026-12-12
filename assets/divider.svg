@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 22" width="960" height="22">
+  <defs>
+    <linearGradient id="line-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22F5D6" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#22F5D6" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#C8FF3D" stop-opacity="0.85"/>
+      <stop offset="80%" stop-color="#22F5D6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22F5D6" stop-opacity="0"/>
+    </linearGradient>
+    <path id="beam-l" d="M 480,11 L 40,11"/>
+    <path id="beam-r" d="M 480,11 L 920,11"/>
+  </defs>
+  <line x1="20" y1="11" x2="940" y2="11" stroke="url(#line-fade)" stroke-width="1.2"/>
+  <circle r="2.5" fill="#C8FF3D">
+    <animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#beam-r"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2.5" fill="#22F5D6">
+    <animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#beam-l"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <polygon points="480,4 487,11 480,18 473,11" fill="#081A24" stroke="#C8FF3D" stroke-width="1.4"/>
+  <circle cx="480" cy="11" r="2" fill="#C8FF3D"/>
+</svg>

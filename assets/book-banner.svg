@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 128" width="960" height="128">
+  <title>《CSS 技术揭秘与实战通关》· Coco 著</title>
+  <defs>
+    <linearGradient id="bk-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A232D"/>
+      <stop offset="50%" stop-color="#07121A"/>
+      <stop offset="100%" stop-color="#0C1E26"/>
+    </linearGradient>
+    <linearGradient id="bk-cover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#144956"/>
+      <stop offset="100%" stop-color="#071922"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'SF Mono', ui-monospace, Menlo, monospace; }
+    .sans { font-family: 'SF Pro Display', -apple-system, 'PingFang SC', sans-serif; }
+    @keyframes floatBook { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    @keyframes slideArrow { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(4px); } }
+    @media (prefers-reduced-motion: no-preference) {
+      .book { animation: floatBook 3.6s ease-in-out infinite; }
+      .arrow { animation: slideArrow 1.8s ease-in-out infinite; }
+    }
+  </style>
+  <rect width="960" height="128" rx="16" fill="url(#bk-bg)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="126.5" rx="15.5" fill="none" stroke="#22F5D6" stroke-opacity="0.35" stroke-width="1.3"/>
+
+  <!-- Floating 3D Book Icon -->
+  <g transform="translate(56, 22)" class="book">
+    <polygon points="0,12 52,0 64,6 64,82 12,92 0,84" fill="#07151C" stroke="#22F5D6" stroke-width="1.5"/>
+    <polygon points="12,16 64,6 64,82 12,92" fill="url(#bk-cover)" stroke="#C8FF3D" stroke-width="1.5"/>
+    <line x1="22" y1="34" x2="54" y2="28" stroke="#C8FF3D" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="22" y1="46" x2="48" y2="41" stroke="#22F5D6" stroke-width="2" stroke-linecap="round"/>
+    <line x1="22" y1="57" x2="42" y2="53" stroke="#56B8FF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Book Copy -->
+  <text x="158" y="42" class="mono" font-size="10.5" fill="#C8FF3D" letter-spacing="1.8">PUBLISHED BOOK // 个人技术著作</text>
+  <text x="158" y="75" class="sans" font-size="24" font-weight="700" fill="#F2F8FC">《CSS 技术揭秘与实战通关》</text>
+  <text x="158" y="102" class="sans" font-size="14" fill="#92B8C4">从底层布局原理到创意动效实战，系统拆解现代 CSS 工程中的核心难题</text>
+
+  <!-- CTA Pill -->
+  <g transform="translate(768, 44)">
+    <rect width="154" height="40" rx="10" fill="#0E2D29" stroke="#C8FF3D" stroke-width="1.4"/>
+    <text x="64" y="25" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#D5FF66">探索本书</text>
+    <text x="118" y="25" class="mono arrow" font-size="15" font-weight="700" fill="#C8FF3D">→</text>
+  </g>
+</svg>

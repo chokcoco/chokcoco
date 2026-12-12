@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330">
+  <title>AI Agent 全栈训练营 · Multi-Agent 端到端协作引擎</title>
+  <defs>
+    <radialGradient id="eng-bg" cx="50%" cy="52%" r="62%">
+      <stop offset="0%" stop-color="#0E3440"/>
+      <stop offset="55%" stop-color="#071822"/>
+      <stop offset="100%" stop-color="#05090E"/>
+    </radialGradient>
+    <radialGradient id="hub-glow">
+      <stop offset="0%" stop-color="#C8FF3D" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#22F5D6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22F5D6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="eng-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#5BC8D4" opacity="0.2"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Circuit paths -->
+    <path id="p-spec" d="M 196,120 H 295 Q 325,120 355,148 L 410,165"/>
+    <path id="p-code" d="M 196,225 H 295 Q 325,225 355,197 L 410,175"/>
+    <path id="p-rev"  d="M 550,165 L 605,148 Q 635,120 665,120 H 764"/>
+    <path id="p-test" d="M 550,175 L 605,197 Q 635,225 665,225 H 764"/>
+    <path id="p-loop" d="M 850,256 V 274 Q 850,284 840,284 H 120 Q 110,284 110,274 V 256"/>
+  </defs>
+  <style>
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace; }
+    .sans { font-family: 'SF Pro Display', 'Inter', -apple-system, 'PingFang SC', sans-serif; }
+    @keyframes spinCW { to { transform: rotate(360deg); } }
+    @keyframes spinCCW { to { transform: rotate(-360deg); } }
+    @keyframes flowDash { to { stroke-dashoffset: -120; } }
+    @keyframes ping { 0% { transform: scale(0.7); opacity: 0.9; } 100% { transform: scale(1.75); opacity: 0; } }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.2; } }
+    @keyframes cardGlow { 0%,100% { stroke-opacity: 0.35; } 50% { stroke-opacity: 0.95; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .cw { animation: spinCW 18s linear infinite; }
+      .ccw { animation: spinCCW 12s linear infinite; }
+      .flow { animation: flowDash 3.2s linear infinite; }
+      .ping { animation: ping 2.8s ease-out infinite; }
+      .blink { animation: blink 1.5s ease-in-out infinite; }
+      .cg1 { animation: cardGlow 4s ease-in-out infinite; }
+      .cg2 { animation: cardGlow 4s ease-in-out -1s infinite; }
+      .cg3 { animation: cardGlow 4s ease-in-out -2s infinite; }
+      .cg4 { animation: cardGlow 4s ease-in-out -3s infinite; }
+    }
+  </style>
+
+  <rect width="960" height="330" rx="18" fill="url(#eng-bg)"/>
+  <rect width="960" height="330" rx="18" fill="url(#eng-grid)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="328.5" rx="17.5" fill="none" stroke="#22F5D6" stroke-opacity="0.38" stroke-width="1.4"/>
+
+  <!-- Top Telemetry Header -->
+  <path d="M 24 48 H 936" stroke="#22F5D6" stroke-opacity="0.18"/>
+  <circle cx="38" cy="28" r="4" fill="#C8FF3D" class="blink" filter="url(#glow)"/>
+  <text x="52" y="32" class="mono" font-size="11.5" fill="#9CECE3" letter-spacing="1.8">MULTI-AGENT ORCHESTRATION // AI AGENT 全栈训练营实战架构</text>
+  <rect x="780" y="16" width="154" height="22" rx="4" fill="#10291D" stroke="#C8FF3D" stroke-opacity="0.5"/>
+  <text x="857" y="31" text-anchor="middle" class="mono" font-size="10.5" fill="#C8FF3D" letter-spacing="1">PRODUCTION READY ↗</text>
+
+  <!-- Circuit Buses -->
+  <g fill="none" stroke-linecap="round">
+    <use href="#p-spec" stroke="#1E4B57" stroke-width="3"/>
+    <use href="#p-code" stroke="#1E4B57" stroke-width="3"/>
+    <use href="#p-rev"  stroke="#1E4B57" stroke-width="3"/>
+    <use href="#p-test" stroke="#1E4B57" stroke-width="3"/>
+    <use href="#p-loop" stroke="#183A45" stroke-width="2" stroke-dasharray="5 6"/>
+
+    <!-- Animated glowing dashes -->
+    <use href="#p-spec" stroke="#C8FF3D" stroke-width="2.5" stroke-dasharray="22 98" class="flow"/>
+    <use href="#p-code" stroke="#22F5D6" stroke-width="2.5" stroke-dasharray="22 98" class="flow"/>
+    <use href="#p-rev"  stroke="#56B8FF" stroke-width="2.5" stroke-dasharray="22 98" class="flow"/>
+    <use href="#p-test" stroke="#22F5D6" stroke-width="2.5" stroke-dasharray="22 98" class="flow"/>
+    <use href="#p-loop" stroke="#C8FF3D" stroke-width="2" stroke-dasharray="18 102" class="flow" opacity="0.7"/>
+  </g>
+
+  <!-- Kinetic Energy Packets -->
+  <circle r="4" fill="#C8FF3D" filter="url(#glow)">
+    <animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#p-spec"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#22F5D6" filter="url(#glow)">
+    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite"><mpath href="#p-code"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#56B8FF" filter="url(#glow)">
+    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite"><mpath href="#p-rev"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#22F5D6" filter="url(#glow)">
+    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite"><mpath href="#p-test"/></animateMotion>
+  </circle>
+  <circle r="3.2" fill="#C8FF3D" filter="url(#glow)">
+    <animateMotion dur="4.2s" repeatCount="indefinite"><mpath href="#p-loop"/></animateMotion>
+  </circle>
+
+  <!-- Central Orchestrator Core -->
+  <g transform="translate(480, 170)">
+    <circle r="92" fill="url(#hub-glow)"/>
+    <circle r="54" fill="none" stroke="#22F5D6" stroke-width="1.5" class="ping"/>
+    <circle r="68" fill="none" stroke="#22F5D6" stroke-width="1.5" stroke-dasharray="18 10 4 10" stroke-opacity="0.7" class="cw"/>
+    <circle r="56" fill="none" stroke="#C8FF3D" stroke-width="2.4" stroke-dasharray="32 24" class="ccw"/>
+    <circle r="44" fill="#071922" stroke="#22F5D6" stroke-width="1.5"/>
+    <path d="M 0,-20 Q 2,-2 20,0 Q 2,2 0,20 Q -2,2 -20,0 Q -2,-2 0,-20 Z" fill="#C8FF3D" filter="url(#glow)"/>
+    <text y="88" text-anchor="middle" class="mono" font-size="10.5" fill="#C8FF3D" letter-spacing="1.6">ORCHESTRATOR CORE</text>
+  </g>
+
+  <!-- Agent Node 1: Spec Agent -->
+  <g transform="translate(36, 82)">
+    <rect width="160" height="74" rx="12" fill="#081922" stroke="#C8FF3D" stroke-width="1.5" class="cg1"/>
+    <circle cx="144" cy="16" r="3.5" fill="#C8FF3D" class="blink"/>
+    <text x="16" y="24" class="mono" font-size="9.5" fill="#C8FF3D" letter-spacing="1">01 // SPEC</text>
+    <text x="16" y="46" class="sans" font-size="16" font-weight="700" fill="#F2F8FC">Spec Agent</text>
+    <text x="16" y="63" class="sans" font-size="11" fill="#89B3BE">产品需求拆解 · 架构设计</text>
+  </g>
+
+  <!-- Agent Node 2: Coding Agent -->
+  <g transform="translate(36, 186)">
+    <rect width="160" height="74" rx="12" fill="#081922" stroke="#22F5D6" stroke-width="1.5" class="cg2"/>
+    <circle cx="144" cy="16" r="3.5" fill="#22F5D6" class="blink"/>
+    <text x="16" y="24" class="mono" font-size="9.5" fill="#22F5D6" letter-spacing="1">02 // CODE</text>
+    <text x="16" y="46" class="sans" font-size="16" font-weight="700" fill="#F2F8FC">Coding Agent</text>
+    <text x="16" y="63" class="sans" font-size="11" fill="#89B3BE">全栈代码生成 · 工具编排</text>
+  </g>
+
+  <!-- Agent Node 3: Review Agent -->
+  <g transform="translate(764, 82)">
+    <rect width="160" height="74" rx="12" fill="#081922" stroke="#56B8FF" stroke-width="1.5" class="cg3"/>
+    <circle cx="144" cy="16" r="3.5" fill="#56B8FF" class="blink"/>
+    <text x="16" y="24" class="mono" font-size="9.5" fill="#56B8FF" letter-spacing="1">03 // REVIEW</text>
+    <text x="16" y="46" class="sans" font-size="16" font-weight="700" fill="#F2F8FC">Review Agent</text>
+    <text x="16" y="63" class="sans" font-size="11" fill="#89B3BE">静态扫描 · 架构合规评审</text>
+  </g>
+
+  <!-- Agent Node 4: Test Agent -->
+  <g transform="translate(764, 186)">
+    <rect width="160" height="74" rx="12" fill="#081922" stroke="#22F5D6" stroke-width="1.5" class="cg4"/>
+    <circle cx="144" cy="16" r="3.5" fill="#22F5D6" class="blink"/>
+    <text x="16" y="24" class="mono" font-size="9.5" fill="#22F5D6" letter-spacing="1">04 // EVAL</text>
+    <text x="16" y="46" class="sans" font-size="16" font-weight="700" fill="#F2F8FC">Test Agent</text>
+    <text x="16" y="63" class="sans" font-size="11" fill="#89B3BE">量化测评 · 端到端自迭代</text>
+  </g>
+
+  <!-- Bottom Self-Iteration Loop Label -->
+  <rect x="330" y="274" width="300" height="22" rx="11" fill="#071822" stroke="#22F5D6" stroke-opacity="0.35"/>
+  <text x="480" y="288.5" text-anchor="middle" class="mono" font-size="10" fill="#8CEAE0" letter-spacing="1.2">SELF-ITERATION &amp; EVAL CLOSED LOOP</text>
+  <text x="480" y="315" text-anchor="middle" class="sans" font-size="12" fill="#6D9BA6">大厂专家联合创办 · 真实复杂 AI Agent 项目 0→1 上线交付 · 点击进入训练营官网 →</text>
+</svg>

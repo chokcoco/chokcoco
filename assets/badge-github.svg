@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 36" width="156" height="36">
+  <title>GITHUB</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C1C24"/>
+      <stop offset="100%" stop-color="#060C12"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="154.5" height="34.5" rx="8" fill="url(#bg)" stroke="#EBF5FA" stroke-opacity="0.45" stroke-width="1.2"/>
+  <path d="M 1 8 L 8 1" stroke="#EBF5FA" stroke-width="1.5" stroke-opacity="0.7"/>
+  <g transform="translate(10, 6)">
+    <path d="M12 5a7 7 0 00-2.2 13.6c.3.1.5-.1.5-.3v-1.3c-2 .4-2.4-.9-2.4-.9-.3-.8-.8-1-.8-1-.7-.4.1-.4.1-.4.7.1 1.1.7 1.1.7.6 1.1 1.7.8 2.1.6.1-.5.2-.8.5-1-1.6-.2-3.2-.8-3.2-3.5 0-.8.3-1.4.7-1.9-.1-.2-.3-.9.1-1.9 0 0 .6-.2 1.9.7a6.6 6.6 0 013.5 0c1.3-.9 1.9-.7 1.9-.7.4 1 .2 1.7.1 1.9.5.5.7 1.1.7 1.9 0 2.7-1.7 3.3-3.2 3.5.3.2.5.7.5 1.3v2c0 .2.2.4.5.3A7 7 0 0012 5z" fill="#EBF5FA"/>
+  </g>
+  <text x="42" y="22.5" font-family="'SF Mono', 'PingFang SC', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#EBF5FA" letter-spacing="0.6">GITHUB</text>
+  <circle cx="143" cy="18" r="2.2" fill="#EBF5FA" opacity="0.85"/>
+</svg>

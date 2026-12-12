@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 220" width="310" height="220">
+  <title>coco-skill-hub · Agent 技能库</title>
+  <defs>
+    <radialGradient id="g1" cx="50%" cy="34%" r="58%">
+      <stop offset="0%" stop-color="#C8FF3D" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#05090E" stop-opacity="0"/>
+    </radialGradient>
+    <path id="e1" d="M 155,74 L 84,48"/>
+    <path id="e2" d="M 155,74 L 226,48"/>
+    <path id="e3" d="M 155,74 L 94,104"/>
+    <path id="e4" d="M 155,74 L 216,104"/>
+    <path id="e5" d="M 84,48 L 155,28 L 226,48"/>
+  </defs>
+  <style>
+    .mono { font-family: 'SF Mono', ui-monospace, Menlo, monospace; }
+    .sans { font-family: 'SF Pro Display', -apple-system, 'PingFang SC', sans-serif; }
+    @keyframes pulse { 0%,100% { transform: scale(0.9); opacity: 0.7; } 50% { transform: scale(1.15); opacity: 1; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .hub { transform-origin: 155px 74px; animation: pulse 2.6s ease-in-out infinite; }
+    }
+  </style>
+  <rect width="310" height="220" rx="16" fill="#060D14"/>
+  <rect width="310" height="220" rx="16" fill="url(#g1)"/>
+  <rect x="0.75" y="0.75" width="308.5" height="218.5" rx="15.5" fill="none" stroke="#C8FF3D" stroke-opacity="0.38" stroke-width="1.3"/>
+  <text x="18" y="24" class="mono" font-size="9.5" fill="#C8FF3D" opacity="0.85">OSS.01 // SKILLS</text>
+  <path d="M 278 18 h 12 v 12 m 0 -12 l -13 13" stroke="#C8FF3D" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Neural Edges -->
+  <g fill="none" stroke="#C8FF3D" stroke-opacity="0.32" stroke-width="1.4">
+    <use href="#e1"/><use href="#e2"/><use href="#e3"/><use href="#e4"/><use href="#e5"/>
+  </g>
+  <!-- Synaptic Pulses -->
+  <circle r="3" fill="#C8FF3D"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#e1"/></animateMotion></circle>
+  <circle r="3" fill="#22F5D6"><animateMotion dur="2.1s" begin="-0.5s" repeatCount="indefinite"><mpath href="#e2"/></animateMotion></circle>
+  <circle r="3" fill="#C8FF3D"><animateMotion dur="1.9s" begin="-1.0s" repeatCount="indefinite"><mpath href="#e3"/></animateMotion></circle>
+  <circle r="3" fill="#22F5D6"><animateMotion dur="2.2s" begin="-1.4s" repeatCount="indefinite"><mpath href="#e4"/></animateMotion></circle>
+  <circle r="2.5" fill="#FFFFFF"><animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#e5"/></animateMotion></circle>
+
+  <!-- Nodes -->
+  <g fill="#0A2028" stroke="#C8FF3D" stroke-width="1.6">
+    <circle cx="84" cy="48" r="7"/><circle cx="226" cy="48" r="7"/>
+    <circle cx="94" cy="104" r="6"/><circle cx="216" cy="104" r="6"/>
+    <circle cx="155" cy="28" r="6"/>
+  </g>
+  <g class="hub">
+    <circle cx="155" cy="74" r="17" fill="#10291B" stroke="#C8FF3D" stroke-width="2"/>
+    <circle cx="155" cy="74" r="6" fill="#C8FF3D"/>
+  </g>
+
+  <text x="155" y="160" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#F2F8FC">coco-skill-hub</text>
+  <text x="155" y="186" text-anchor="middle" class="sans" font-size="13.5" fill="#9BBBC5">内容创作与技术表达 Agent 技能库</text>
+</svg>

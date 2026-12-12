@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coco · GitHub README 重构方案对比预览</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --panel: #161b22;
+    --fg: #e6edf3;
+    --muted: #8b949e;
+    --border: #30363d;
+    --link: #58a6ff;
+    --accent: #c8ff3d;
+  }
+  body.light {
+    --bg: #ffffff;
+    --panel: #f6f8fa;
+    --fg: #1f2328;
+    --muted: #656d76;
+    --border: #d0d7de;
+    --link: #0969da;
+    --accent: #0969da;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+    color: var(--fg);
+    background: var(--bg);
+    margin: 0;
+    padding: 16px 16px 48px;
+    transition: background .2s ease, color .2s ease;
+  }
+  .toolbar {
+    max-width: 960px;
+    margin: 0 auto 18px;
+    padding: 12px 14px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .tabs, .controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  button {
+    font: 500 13px/1 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+    color: var(--fg);
+    background: transparent;
+    border: 1px solid var(--border);
+    padding: 9px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all .15s ease;
+  }
+  button:hover { border-color: var(--link); }
+  button[aria-pressed="true"] {
+    background: #102a2e;
+    border-color: #22f5d6;
+    color: #c8ff3d;
+  }
+  button.amber[aria-pressed="true"] {
+    background: #29160b;
+    border-color: #ff6b1a;
+    color: #ffb830;
+  }
+  main {
+    max-width: 920px;
+    margin: 0 auto;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: clamp(16px, 3vw, 32px);
+    background: var(--bg);
+  }
+  main.mobile { max-width: 390px; padding: 16px; }
+  .view { display: none; }
+  .view.active { display: block; }
+  img { max-width: 100%; height: auto; vertical-align: middle; }
+  p { margin: 0 0 16px; }
+  h2 { font-size: 22px; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin: 24px 0 16px; }
+  h3 { font-size: 19px; margin: 18px 0 12px; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 16px; }
+  td { border: 1px solid var(--border); padding: 14px 16px; vertical-align: top; }
+  ul { padding-left: 1.4em; margin: 8px 0; }
+  li + li { margin-top: 6px; }
+  .center { text-align: center; }
+  .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 16px; }
+  .cards { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px; }
+  .cards a { flex: 1 1 260px; max-width: 32%; }
+  main.mobile .cards a { max-width: 100%; flex-basis: 100%; }
+  main.mobile table, main.mobile tbody, main.mobile tr, main.mobile td { display: block; width: 100% !important; }
+  .meta-note {
+    max-width: 920px;
+    margin: 0 auto 14px;
+    font-size: 13px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <div class="tabs">
+    <button id="tab-v1" aria-pressed="true">方案 A · Kinetic HUD (青绿赛博)</button>
+    <button id="tab-v2" class="amber" aria-pressed="false">方案 B · Monolith (黑金熔岩)</button>
+    <button id="tab-cur" aria-pressed="false">原版 (Current)</button>
+  </div>
+  <div class="controls">
+    <button id="btn-theme" aria-pressed="false">切换浅色模式</button>
+    <button id="btn-width" aria-pressed="false">手机宽度</button>
+  </div>
+</div>
+
+<div class="meta-note">
+  <span id="file-label">当前预览：versions/v1/README.md</span>
+  <span>所有 SVG 动画均采用 GitHub 原生兼容的 CSS + SMIL 驱动</span>
+</div>
+
+<main id="canvas">
+  <!-- VERSION A -->
+  <section id="view-v1" class="view active">
+    <p class="center"><img src="versions/v1/assets/hero.svg" width="100%" alt="Coco Hero V1"></p>
+    <div class="badges">
+      <a href="versions/v1/assets/wechat-card.svg"><img src="versions/v1/assets/badge-wechat.svg" height="34" alt="微信公众号"></a>
+      <a href="mailto:308695699@qq.com"><img src="versions/v1/assets/badge-mail.svg" height="34" alt="Email"></a>
+      <a href="https://github.com/chokcoco"><img src="versions/v1/assets/badge-github.svg" height="34" alt="GitHub"></a>
+      <a href="https://juejin.cn/user/2330620350437678"><img src="versions/v1/assets/badge-juejin.svg" height="34" alt="掘金"></a>
+      <a href="https://codepen.io/Chokcoco"><img src="versions/v1/assets/badge-codepen.svg" height="34" alt="CodePen"></a>
+    </div>
+    <p class="center">
+      嗨，我是 <strong>Coco</strong>，曾任 <strong>Tencent、Shopee</strong> 专家工程师，前 CSS 魔法师，国服第一切图仔。<br>
+      目前专注于 <strong>AI Agent</strong> 领域，拥抱变化，用「AI」改变世界。
+    </p>
+    <p class="center"><img src="versions/v1/assets/divider.svg" width="100%" alt=""></p>
+
+    <h3>⚡ AI Agent 全栈训练营</h3>
+    <p>我和几位大厂专家工程师一起创办了一个 <strong>AI Agent 全栈训练营</strong>。通过多个一线真实实战项目，带你从产品视角拆解需求，用全栈思维做架构设计，完成大厂内部也在落地的各类<strong>复杂 AI Agent 系统</strong>。</p>
+    <p class="center"><a href="https://cocoai.site/interview/"><img src="versions/v1/assets/agent-engine.svg" width="100%" alt="Multi-Agent Engine"></a></p>
+    <p class="center"><strong><a href="https://cocoai.site/interview/">进入训练营官网 →</a></strong> &nbsp;·&nbsp; <a href="https://mp.weixin.qq.com/s/iRhGo2kDlMSkEu3RhBDC9A">查看课程大纲与报名介绍 ↗</a></p>
+
+    <p class="center"><img src="versions/v1/assets/divider.svg" width="100%" alt=""></p>
+
+    <h3>📡 Coco AI 思维实验室</h3>
+    <table>
+      <tr>
+        <td width="38%" align="center" style="vertical-align:middle">
+          <a href="versions/v1/assets/wechat-card.svg"><img src="versions/v1/assets/wechat-card.svg" width="240" alt="微信扫码关注"></a>
+        </td>
+        <td width="62%">
+          <p>我的技术公众号，持续输出 <strong>AI 前沿洞察</strong>、<strong>Agent 工程编程技巧</strong>与<strong>顶级前端动效实战</strong>。</p>
+          <p><strong>最近五篇精选文章</strong></p>
+          <ul>
+            <li><a href="https://mp.weixin.qq.com/s/RCRZdNed-Ma-yLtBxxMlSA">告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/4TqUfATRXu_wi4OGVaxl1w">写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/web5YITt2JxL8B43HQNwSg">Gemini 4 实测一周：它甚至比你更懂你自己想干嘛</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/_g1YJ0u9b1wFIEqiWIFFDQ">体验了下 Workbuddy，竟然意外的好用</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/wqVDgKF8laHUfAIW3VIKmg">从“编排控制”到“持续交付”：AI Agent 的量化、测评与自迭代闭环</a></li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+
+    <p class="center"><img src="versions/v1/assets/divider.svg" width="100%" alt=""></p>
+
+    <h3>🧩 开源作品与技术著作</h3>
+    <div class="cards">
+      <a href="https://github.com/chokcoco/coco-skill-hub"><img src="versions/v1/assets/card-skills.svg" width="100%" alt="coco-skill-hub"></a>
+      <a href="https://github.com/chokcoco/iCSS"><img src="versions/v1/assets/card-icss.svg" width="100%" alt="iCSS"></a>
+      <a href="https://github.com/chokcoco/CSS-Inspiration"><img src="versions/v1/assets/card-inspiration.svg" width="100%" alt="CSS Inspiration"></a>
+    </div>
+    <p class="center"><a href="https://s.juejin.cn/ds/yNAG9tt/"><img src="versions/v1/assets/book-banner.svg" width="100%" alt="CSS 技术揭秘与实战通关"></a></p>
+  </section>
+
+  <!-- VERSION B -->
+  <section id="view-v2" class="view">
+    <p class="center"><img src="versions/v2/assets/hero.svg" width="100%" alt="Coco Hero V2"></p>
+    <div class="badges">
+      <a href="versions/v2/assets/wechat-pass.svg"><img src="versions/v2/assets/dock-wechat.svg" height="34" alt="微信公众号"></a>
+      <a href="mailto:308695699@qq.com"><img src="versions/v2/assets/dock-mail.svg" height="34" alt="Email"></a>
+      <a href="https://github.com/chokcoco"><img src="versions/v2/assets/dock-github.svg" height="34" alt="GitHub"></a>
+      <a href="https://juejin.cn/user/2330620350437678"><img src="versions/v2/assets/dock-juejin.svg" height="34" alt="掘金"></a>
+      <a href="https://codepen.io/Chokcoco"><img src="versions/v2/assets/dock-codepen.svg" height="34" alt="CodePen"></a>
+    </div>
+    <p class="center">
+      嗨，我是 <strong>Coco</strong>，曾任 <strong>Tencent、Shopee</strong> 专家工程师，前 CSS 魔法师，国服第一切图仔。<br>
+      目前专注于 <strong>AI Agent</strong> 领域，拥抱变化，用「AI」改变世界。
+    </p>
+
+    <p class="center"><img src="versions/v2/assets/section-01.svg" width="100%" alt="01 AI Agent 全栈训练营"></p>
+    <p>我和几位大厂专家工程师一起创办了一个 <strong>AI Agent 全栈训练营</strong>。我们用多个 AI 实战项目，带你从产品视角拆解需求，用全栈思维做架构设计，完成当下一线互联网大厂内部也在做的各类<strong>复杂 AI Agent</strong>。</p>
+    <p class="center"><a href="https://cocoai.site/interview/"><img src="versions/v2/assets/agent-silicon.svg" width="100%" alt="Agent Silicon Architecture"></a></p>
+    <p class="center"><strong><a href="https://cocoai.site/interview/">进入训练营官网 →</a></strong> &nbsp;·&nbsp; <a href="https://mp.weixin.qq.com/s/iRhGo2kDlMSkEu3RhBDC9A">课程与报名介绍 ↗</a></p>
+
+    <p class="center"><img src="versions/v2/assets/section-02.svg" width="100%" alt="02 Coco AI 思维实验室"></p>
+    <table>
+      <tr>
+        <td width="38%" align="center" style="vertical-align:middle">
+          <a href="versions/v2/assets/wechat-pass.svg"><img src="versions/v2/assets/wechat-pass.svg" width="240" alt="微信扫码关注"></a>
+        </td>
+        <td width="62%">
+          <p>我的技术公众号，涵盖各类 <strong>AI 前沿信息</strong>、<strong>Agent 编程技巧</strong>和<strong>前端动效实战</strong>。</p>
+          <p><strong>最近五篇文章</strong></p>
+          <ul>
+            <li><a href="https://mp.weixin.qq.com/s/RCRZdNed-Ma-yLtBxxMlSA">告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/4TqUfATRXu_wi4OGVaxl1w">写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/web5YITt2JxL8B43HQNwSg">Gemini 4 实测一周：它甚至比你更懂你自己想干嘛</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/_g1YJ0u9b1wFIEqiWIFFDQ">体验了下 Workbuddy，竟然意外的好用</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/wqVDgKF8laHUfAIW3VIKmg">从“编排控制”到“持续交付”：AI Agent 的量化、测评与自迭代闭环</a></li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+
+    <p class="center"><img src="versions/v2/assets/section-03.svg" width="100%" alt="03 开源作品与技术著作"></p>
+    <div class="cards">
+      <a href="https://github.com/chokcoco/coco-skill-hub"><img src="versions/v2/assets/card-skills.svg" width="100%" alt="coco-skill-hub"></a>
+      <a href="https://github.com/chokcoco/iCSS"><img src="versions/v2/assets/card-icss.svg" width="100%" alt="iCSS"></a>
+      <a href="https://github.com/chokcoco/CSS-Inspiration"><img src="versions/v2/assets/card-inspiration.svg" width="100%" alt="CSS Inspiration"></a>
+    </div>
+    <p class="center"><a href="https://s.juejin.cn/ds/yNAG9tt/"><img src="versions/v2/assets/book-monolith.svg" width="100%" alt="CSS 技术揭秘与实战通关"></a></p>
+  </section>
+
+  <!-- CURRENT -->
+  <section id="view-cur" class="view">
+    <p><img src="assets/coco.svg" width="100%" alt="Coco Current"></p>
+    <p>嗨，我是 <strong>Coco</strong>，曾任 Tencent、Shopee 专家工程师，前 CSS 魔法师，国服第一切图仔。<br>目前专注于 <strong>AI Agent</strong> 领域，拥抱变化，用「AI」改变世界。</p>
+    <p>
+      <a href="assets/wechat.svg"><img src="assets/wechat-mono.svg" width="20" alt="微信公众号"></a> &nbsp;
+      <a href="mailto:308695699@qq.com"><img src="assets/mail-mono.svg" width="20" alt="邮件"></a> &nbsp;
+      <a href="https://github.com/chokcoco"><img src="assets/github-mono.svg" width="20" alt="GitHub"></a> &nbsp;
+      <a href="https://juejin.cn/user/2330620350437678"><img src="assets/juejin-mono.svg" width="20" alt="掘金"></a> &nbsp;
+      <a href="https://codepen.io/Chokcoco"><img src="assets/codepen-mono.svg" width="20" alt="CodePen"></a>
+    </p>
+    <table>
+      <tr>
+        <td width="50%">
+          <h3><img src="assets/signal.svg" width="26" alt=""> Coco AI思维实验室</h3>
+          <p>我的技术公众号，涵盖各类 AI 前沿信息、Agent 编程技巧和前端动效实战。</p>
+          <p class="center"><a href="assets/wechat.svg"><img width="180" src="assets/wechat.svg" alt="微信扫码"></a></p>
+          <p><strong>最近五篇文章</strong></p>
+          <ul>
+            <li><a href="https://mp.weixin.qq.com/s/RCRZdNed-Ma-yLtBxxMlSA">告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/4TqUfATRXu_wi4OGVaxl1w">写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/web5YITt2JxL8B43HQNwSg">Gemini 4 实测一周：它甚至比你更懂你自己想干嘛</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/_g1YJ0u9b1wFIEqiWIFFDQ">体验了下 Workbuddy，竟然意外的好用</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/wqVDgKF8laHUfAIW3VIKmg">从“编排控制”到“持续交付”：AI Agent 的量化、测评与自迭代闭环</a></li>
+          </ul>
+        </td>
+        <td width="50%">
+          <h3><img src="assets/signal.svg" width="26" alt=""> <a href="https://cocoai.site/interview/">AI Agent 全栈训练营 ↗</a></h3>
+          <p>我和几位大厂专家工程师一起创办了一个 AI Agent 训练营。我们用多个 AI 实战项目，带你从产品视角拆解需求，用全栈思维做架构设计，完成当下一线互联网大厂内部也在做的各类<strong>复杂 AI Agent</strong>。</p>
+          <p><a href="https://cocoai.site/interview/"><img src="assets/flow.svg" width="100%" alt="Flow"></a></p>
+          <p><strong><a href="https://cocoai.site/interview/">进入训练营官网 →</a></strong> · <a href="https://mp.weixin.qq.com/s/iRhGo2kDlMSkEu3RhBDC9A">课程与报名介绍</a></p>
+        </td>
+      </tr>
+    </table>
+    <h2><img src="assets/signal.svg" width="30" alt=""> 开源作品</h2>
+    <div class="cards">
+      <a href="https://github.com/chokcoco/coco-skill-hub"><img src="assets/skills.svg" width="100%" alt="skills"></a>
+      <a href="https://github.com/chokcoco/iCSS"><img src="assets/icss.svg" width="100%" alt="iCSS"></a>
+      <a href="https://github.com/chokcoco/CSS-Inspiration"><img src="assets/inspiration.svg" width="100%" alt="inspiration"></a>
+    </div>
+    <p>我的 CSS 书籍 <a href="https://s.juejin.cn/ds/yNAG9tt/">《CSS 技术揭秘与实战通关》</a> · 从布局原理到创意动效，拆解 CSS 实战中的难题。</p>
+  </section>
+</main>
+
+<script>
+  const tabs = [
+    { btn: document.getElementById('tab-v1'), view: document.getElementById('view-v1'), label: 'versions/v1/README.md' },
+    { btn: document.getElementById('tab-v2'), view: document.getElementById('view-v2'), label: 'versions/v2/README.md' },
+    { btn: document.getElementById('tab-cur'), view: document.getElementById('view-cur'), label: 'README.md (原版)' },
+  ];
+  const fileLabel = document.getElementById('file-label');
+  tabs.forEach(item => {
+    item.btn.onclick = () => {
+      tabs.forEach(t => {
+        t.btn.setAttribute('aria-pressed', t === item);
+        t.view.classList.toggle('active', t === item);
+      });
+      fileLabel.textContent = '当前预览：' + item.label;
+    };
+  });
+  const btnTheme = document.getElementById('btn-theme');
+  btnTheme.onclick = () => {
+    const isLight = document.body.classList.toggle('light');
+    btnTheme.setAttribute('aria-pressed', isLight);
+    btnTheme.textContent = isLight ? '切换深色模式' : '切换浅色模式';
+  };
+  const btnWidth = document.getElementById('btn-width');
+  btnWidth.onclick = () => {
+    const isMob = document.getElementById('canvas').classList.toggle('mobile');
+    btnWidth.setAttribute('aria-pressed', isMob);
+  };
+</script>
+</body>
+</html>

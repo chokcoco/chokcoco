@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 220" width="310" height="220">
+  <title>CSS Inspiration · 创意动效实验</title>
+  <defs>
+    <path id="lis1" d="M155.0,76.0 L161.1,81.4 L167.1,86.6 L172.9,91.3 L178.6,95.3 L184.0,98.5 L189.1,100.7 L193.8,101.9 L198.1,101.9 L201.9,100.7 L205.2,98.5 L208.0,95.3 L210.2,91.3 L211.7,86.6 L212.7,81.4 L213.0,76.0 L212.7,70.6 L211.7,65.4 L210.2,60.7 L208.0,56.7 L205.2,53.5 L201.9,51.3 L198.1,50.1 L193.8,50.1 L189.1,51.3 L184.0,53.5 L178.6,56.7 L172.9,60.7 L167.1,65.4 L161.1,70.6 L155.0,76.0 L148.9,81.4 L142.9,86.6 L137.1,91.3 L131.4,95.3 L126.0,98.5 L120.9,100.7 L116.2,101.9 L111.9,101.9 L108.1,100.7 L104.8,98.5 L102.0,95.3 L99.8,91.3 L98.3,86.6 L97.3,81.4 L97.0,76.0 L97.3,70.6 L98.3,65.4 L99.8,60.7 L102.0,56.7 L104.8,53.5 L108.1,51.3 L111.9,50.1 L116.2,50.1 L120.9,51.3 L126.0,53.5 L131.4,56.7 L137.1,60.7 L142.9,65.4 L148.9,70.6 L155.0,76.0 Z"/>
+    <path id="lis2" d="M182.8,76.0 L188.0,84.0 L192.8,91.3 L197.2,97.0 L201.1,100.7 L204.5,102.0 L207.4,100.7 L209.7,97.0 L211.4,91.3 L212.5,84.0 L213.0,76.0 L212.8,68.0 L212.0,60.7 L210.6,55.0 L208.5,51.3 L205.9,50.0 L202.7,51.3 L199.0,55.0 L194.8,60.7 L190.2,68.0 L185.2,76.0 L179.8,84.0 L174.2,91.3 L168.4,97.0 L162.4,100.7 L156.4,102.0 L150.3,100.7 L144.3,97.0 L138.4,91.3 L132.7,84.0 L127.2,76.0 L122.0,68.0 L117.2,60.7 L112.8,55.0 L108.9,51.3 L105.5,50.0 L102.6,51.3 L100.3,55.0 L98.6,60.7 L97.5,68.0 L97.0,76.0 L97.2,84.0 L98.0,91.3 L99.4,97.0 L101.5,100.7 L104.1,102.0 L107.3,100.7 L111.0,97.0 L115.2,91.3 L119.8,84.0 L124.8,76.0 L130.2,68.0 L135.8,60.7 L141.6,55.0 L147.6,51.3 L153.6,50.0 L159.7,51.3 L165.7,55.0 L171.6,60.7 L177.3,68.0 L182.8,76.0 Z"/>
+  </defs>
+  <style>
+    .mono { font-family: 'SF Mono', ui-monospace, Menlo, monospace; }
+    .sans { font-family: 'SF Pro Display', -apple-system, 'PingFang SC', sans-serif; }
+  </style>
+  <rect width="310" height="220" rx="14" fill="#0B0D11"/>
+  <rect x="0.75" y="0.75" width="308.5" height="218.5" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+  <rect x="16" y="14" width="52" height="16" rx="3" fill="#23140B" stroke="#FF6B1A" stroke-opacity="0.6"/>
+  <text x="42" y="25.5" text-anchor="middle" class="mono" font-size="9" fill="#FFB830">MOD.03</text>
+  <path d="M 280 18 h 11 v 11 m 0 -11 l -12 12" stroke="#E8EEF5" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <use href="#lis2" fill="none" stroke="#E8EEF5" stroke-opacity="0.22" stroke-width="1.2"/>
+  <use href="#lis1" fill="none" stroke="#FF6B1A" stroke-opacity="0.75" stroke-width="1.6"/>
+  <circle r="3.8" fill="#FFB830">
+    <animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#lis1"/></animateMotion>
+  </circle>
+  <circle r="3" fill="#FFFFFF">
+    <animateMotion dur="4.6s" repeatCount="indefinite"><mpath href="#lis2"/></animateMotion>
+  </circle>
+
+  <text x="155" y="160" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#F2F6FA">CSS Inspiration</text>
+  <text x="155" y="186" text-anchor="middle" class="sans" font-size="13.5" fill="#8C99A6">CSS 创意交互、视觉特效与动画实验</text>
+</svg>

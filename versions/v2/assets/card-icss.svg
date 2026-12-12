@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 220" width="310" height="220">
+  <title>iCSS · CSS 技巧与原理</title>
+  <style>
+    .mono { font-family: 'SF Mono', ui-monospace, Menlo, monospace; }
+    .sans { font-family: 'SF Pro Display', -apple-system, 'PingFang SC', sans-serif; }
+    @keyframes zoomBox {
+      0% { transform: scale(0.35); opacity: 0.1; }
+      50% { opacity: 0.9; }
+      100% { transform: scale(1.25); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .z1 { transform-origin: 155px 78px; animation: zoomBox 3.6s linear infinite; }
+      .z2 { transform-origin: 155px 78px; animation: zoomBox 3.6s linear -1.2s infinite; }
+      .z3 { transform-origin: 155px 78px; animation: zoomBox 3.6s linear -2.4s infinite; }
+    }
+  </style>
+  <rect width="310" height="220" rx="14" fill="#0B0D11"/>
+  <rect x="0.75" y="0.75" width="308.5" height="218.5" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+  <rect x="16" y="14" width="52" height="16" rx="3" fill="#23140B" stroke="#FFB830" stroke-opacity="0.6"/>
+  <text x="42" y="25.5" text-anchor="middle" class="mono" font-size="9" fill="#FFB830">MOD.02</text>
+  <path d="M 280 18 h 11 v 11 m 0 -11 l -12 12" stroke="#FFB830" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- 3D Infinite Perspective Tunnel -->
+  <g fill="none">
+    <rect x="105" y="46" width="100" height="64" rx="6" stroke="#FFB830" stroke-width="1.8" class="z1"/>
+    <rect x="105" y="46" width="100" height="64" rx="6" stroke="#FF6B1A" stroke-width="1.8" class="z2"/>
+    <rect x="105" y="46" width="100" height="64" rx="6" stroke="#E8EEF5" stroke-width="1.5" class="z3"/>
+    <text x="155" y="82" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#FFB830">CSS.CORE</text>
+  </g>
+
+  <text x="155" y="160" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#F2F6FA">iCSS</text>
+  <text x="155" y="186" text-anchor="middle" class="sans" font-size="13.5" fill="#8C99A6">深入剖析 CSS 技巧、布局与渲染原理</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 220" width="310" height="220">
+  <title>coco-skill-hub · Agent 技能库</title>
+  <style>
+    .mono { font-family: 'SF Mono', ui-monospace, Menlo, monospace; }
+    .sans { font-family: 'SF Pro Display', -apple-system, 'PingFang SC', sans-serif; }
+    @keyframes seq { 0%,100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .cell { animation: seq 2.6s ease-in-out infinite; }
+    }
+  </style>
+  <rect width="310" height="220" rx="14" fill="#0B0D11"/>
+  <rect x="0.75" y="0.75" width="308.5" height="218.5" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+  <rect x="16" y="14" width="52" height="16" rx="3" fill="#23140B" stroke="#FF6B1A" stroke-opacity="0.6"/>
+  <text x="42" y="25.5" text-anchor="middle" class="mono" font-size="9" fill="#FFB830">MOD.01</text>
+  <path d="M 280 18 h 11 v 11 m 0 -11 l -12 12" stroke="#FF6B1A" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <rect x="112" y="38" width="22" height="18" rx="4" fill="#1A1E25" stroke="#FF6B1A" stroke-opacity="0.7" stroke-width="1.3" class="cell" style="animation-delay:-0.00s"/>
+  <rect x="144" y="38" width="22" height="18" rx="4" fill="#1A1E25" stroke="#FF6B1A" stroke-opacity="0.7" stroke-width="1.3" class="cell" style="animation-delay:-0.32s"/>
+  <rect x="176" y="38" width="22" height="18" rx="4" fill="#1A1E25" stroke="#FF6B1A" stroke-opacity="0.7" stroke-width="1.3" class="cell" style="animation-delay:-0.64s"/>
+  <rect x="112" y="64" width="22" height="18" rx="4" fill="#1A1E25" stroke="#FF6B1A" stroke-opacity="0.7" stroke-width="1.3" class="cell" style="animation-delay:-0.96s"/>
+  <rect x="144" y="64" width="22" height="18" rx="4" fill="#FF6B1A" stroke="#FFB830" stroke-opacity="0.7" stroke-width="1.3" class="cell" style="animation-delay:-1.28s"/>
+  <rect x="176" y="64" width="22" height="18" rx="4" fill="#1A1E25" stroke="#FF6B1A" stroke-opacity="0.7" stroke-width="1.3" class="cell" style="animation-delay:-1.60s"/>
+  <rect x="112" y="90" width="22" height="18" rx="4" fill="#1A1E25" stroke="#FF6B1A" stroke-opacity="0.7" stroke-width="1.3" class="cell" style="animation-delay:-1.92s"/>
+  <rect x="144" y="90" width="22" height="18" rx="4" fill="#1A1E25" stroke="#FF6B1A" stroke-opacity="0.7" stroke-width="1.3" class="cell" style="animation-delay:-2.24s"/>
+  <rect x="176" y="90" width="22" height="18" rx="4" fill="#1A1E25" stroke="#FF6B1A" stroke-opacity="0.7" stroke-width="1.3" class="cell" style="animation-delay:-2.56s"/>
+  <text x="155" y="160" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#F2F6FA">coco-skill-hub</text>
+  <text x="155" y="186" text-anchor="middle" class="sans" font-size="13.5" fill="#8C99A6">内容创作与技术表达 Agent 技能库</text>
+</svg>

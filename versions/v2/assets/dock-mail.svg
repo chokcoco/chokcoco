@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 36" width="156" height="36">
+  <title>EMAIL 联系</title>
+  <rect x="0.75" y="0.75" width="154.5" height="34.5" rx="6" fill="#0D0F13" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+  <rect x="0.75" y="8" width="3" height="20" rx="1.5" fill="#FFB830"/>
+  <g transform="translate(12, 6)">
+    <path d="M5 8h14v9H5V8zm0 0l7 5 7-5" fill="none" stroke="#FFB830" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="44" y="22.5" font-family="'SF Mono', 'PingFang SC', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#E8EEF5" letter-spacing="0.6">EMAIL 联系</text>
+</svg>

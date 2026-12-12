@@ -1,39 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 168" width="230" height="168">
-  <title>《CSS 技术揭秘与实战通关》· Coco 著</title>
+  <title>《CSS 技术揭秘与实战通关》· 纸质出版著作</title>
   <defs>
     <radialGradient id="g4" cx="50%" cy="34%" r="60%">
-      <stop offset="0%" stop-color="#C8FF3D" stop-opacity="0.2"/>
+      <stop offset="0%" stop-color="#C8FF3D" stop-opacity="0.22"/>
       <stop offset="55%" stop-color="#22F5D6" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#05090E" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="bk-cov" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#144D5A"/>
+      <stop offset="0%" stop-color="#134854"/>
       <stop offset="100%" stop-color="#071922"/>
     </linearGradient>
   </defs>
   <style>
     .mono { font-family: 'SF Mono', ui-monospace, Menlo, monospace; }
     .sans { font-family: 'SF Pro Display', -apple-system, 'PingFang SC', sans-serif; }
-    @keyframes levBook { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    @keyframes levBook { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    @keyframes pageGlow { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
     @media (prefers-reduced-motion: no-preference) {
       .bk { animation: levBook 3.2s ease-in-out infinite; }
+      .pg { animation: pageGlow 2.4s ease-in-out infinite; }
     }
   </style>
   <rect width="230" height="168" rx="14" fill="#060D14"/>
   <rect width="230" height="168" rx="14" fill="url(#g4)"/>
   <rect x="0.75" y="0.75" width="228.5" height="166.5" rx="13.5" fill="none" stroke="#C8FF3D" stroke-opacity="0.52" stroke-width="1.3"/>
-  <text x="14" y="21" class="mono" font-size="9" fill="#C8FF3D" opacity="0.92">BOOK // 个人著作</text>
+  <text x="14" y="21" class="mono" font-size="9" fill="#C8FF3D" opacity="0.92">BOOK.04 // 著作</text>
   <path d="M 204 14 h 10 v 10 m 0 -10 l -11 11" stroke="#C8FF3D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
 
-  <!-- 3D Floating Book Monolith -->
-  <g transform="translate(88, 28)" class="bk">
-    <polygon points="0,10 44,0 54,5 54,66 10,74 0,68" fill="#07151C" stroke="#22F5D6" stroke-width="1.4"/>
-    <polygon points="10,13 54,5 54,66 10,74" fill="url(#bk-cov)" stroke="#C8FF3D" stroke-width="1.4"/>
-    <line x1="18" y1="28" x2="46" y2="23" stroke="#C8FF3D" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="18" y1="38" x2="41" y2="34" stroke="#22F5D6" stroke-width="1.8" stroke-linecap="round"/>
-    <line x1="18" y1="47" x2="36" y2="44" stroke="#56B8FF" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Centered Open/Hardcover Book Icon (centered at x=115, y=62) -->
+  <g transform="translate(115, 62)">
+    <g class="bk">
+      <!-- Subtle glow pedestal -->
+      <ellipse cx="0" cy="29" rx="34" ry="5" fill="#22F5D6" opacity="0.18"/>
+      <!-- Left page / cover -->
+      <path d="M -2,-20 C -14,-23 -28,-22 -38,-17 V 20 C -28,15 -14,15 -2,19 Z" fill="url(#bk-cov)" stroke="#22F5D6" stroke-width="1.5" stroke-linejoin="round"/>
+      <!-- Right page / cover -->
+      <path d="M 2,-20 C 14,-23 28,-22 38,-17 V 20 C 28,15 14,15 2,19 Z" fill="url(#bk-cov)" stroke="#C8FF3D" stroke-width="1.5" stroke-linejoin="round"/>
+      <!-- Book spine -->
+      <line x1="0" y1="-20" x2="0" y2="20" stroke="#C8FF3D" stroke-width="2"/>
+      <!-- Left text lines -->
+      <g stroke="#22F5D6" stroke-width="1.6" stroke-linecap="round" opacity="0.85">
+        <line x1="-30" y1="-8" x2="-9" y2="-10"/>
+        <line x1="-30" y1="0" x2="-11" y2="-2"/>
+        <line x1="-30" y1="8" x2="-15" y2="6"/>
+      </g>
+      <!-- Right text lines -->
+      <g stroke="#C8FF3D" stroke-width="1.6" stroke-linecap="round" class="pg">
+        <line x1="9" y1="-10" x2="30" y2="-8"/>
+        <line x1="11" y1="-2" x2="30" y2="0"/>
+        <line x1="15" y1="6" x2="28" y2="8"/>
+      </g>
+      <!-- Bookmark ribbon -->
+      <path d="M 20,-21 V -3 L 23.5,-6 L 27,-3 V -20 Z" fill="#C8FF3D"/>
+    </g>
   </g>
 
   <text x="115" y="124" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#F2F8FC">《CSS 技术揭秘》</text>
-  <text x="115" y="146" text-anchor="middle" class="sans" font-size="11.5" fill="#9BBBC5">实战通关 · 布局与创意动效</text>
+  <text x="115" y="146" text-anchor="middle" class="sans" font-size="11.5" fill="#9BBBC5">纸质出版图书 · 点击阅读 ↗</text>
 </svg>

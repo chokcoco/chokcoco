@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Coco · AI Agent 架构师 · 前 CSS 魔法师 · @chokcoco">
+  <img src="./assets/hero.svg" width="100%" alt="Coco · AI Agent 架构师 · CSS 魔法师 · @chokcoco">
 </p>
 
 <p align="center">
@@ -11,7 +11,8 @@
 </p>
 
 <p align="center">
-  嗨，我是 <strong>Coco</strong>，曾任 <strong>Tencent、Shopee</strong> 专家工程师，前 CSS 魔法师，国服第一切图仔；目前专注于 <strong>AI Agent</strong> 领域，拥抱变化，用「AI」改变世界。
+  嗨，我是 <strong>Coco</strong>，曾任 <strong>Tencent、Shopee</strong> 专家工程师，CSS 魔法师，国服第一切图仔。<br>
+  目前专注于 <strong>AI Agent</strong> 领域，拥抱变化，用「AI」改变世界。
 </p>
 
 ### 📡 Coco AI 思维实验室
@@ -61,5 +62,9 @@
   <a href="https://github.com/chokcoco/coco-skill-hub"><img width="24%" src="./assets/card-skills.svg" alt="coco-skill-hub · 内容创作与技术表达 Agent Skills"></a>
   <a href="https://github.com/chokcoco/iCSS"><img width="24%" src="./assets/card-icss.svg" alt="iCSS · CSS 技巧与原理"></a>
   <a href="https://github.com/chokcoco/CSS-Inspiration"><img width="24%" src="./assets/card-inspiration.svg" alt="CSS Inspiration · CSS 创意与动画实验"></a>
-  <a href="https://s.juejin.cn/ds/yNAG9tt/"><img width="24%" src="./assets/card-book.svg" alt="《CSS 技术揭秘与实战通关》· Coco 著"></a>
+  <a href="https://s.juejin.cn/ds/yNAG9tt/"><img width="24%" src="./assets/card-book.svg" alt="《CSS 技术揭秘与实战通关》· 纸质出版著作"></a>
+</p>
+
+<p align="center">
+  📚 个人纸质出版图书：<strong><a href="https://s.juejin.cn/ds/yNAG9tt/">《CSS 技术揭秘与实战通关》→</a></strong>　·　从布局原理到创意动效，系统拆解 CSS 实战难题
 </p>

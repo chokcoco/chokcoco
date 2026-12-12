@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560">
+<title>需求、编码、评审与测试 Agent 的协作网络</title>
+<defs>
+  <radialGradient id="field">
+    <stop stop-color="#154453"/><stop offset=".6" stop-color="#0a202b"/><stop offset="1" stop-color="#080e14"/>
+  </radialGradient>
+  <radialGradient id="halo">
+    <stop stop-color="#bcff68" stop-opacity=".65"/><stop offset="1" stop-color="#48efc9" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.5" fill="#78caca" opacity=".23"/>
+  </pattern>
+  <g id="plate" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M-81 0v12L0 52 81 12V0" fill="#0b252f"/>
+    <path d="M-81 0 0-40 81 0 0 40Z" fill="#0a1821"/>
+  </g>
+  <g id="stack">
+    <use href="#plate" y="20"/><use href="#plate" y="4"/>
+    <use href="#plate" y="-12"/>
+  </g>
+  <path id="wire" pathLength="100" d="M320 91H165Q120 91 120 136V263"/>
+  <g id="bus">
+    <use href="#wire" stroke="#376771" stroke-width="3"/>
+    <use href="#wire" class="tail" stroke="#4adbb6" stroke-width="6"/>
+    <use href="#wire" class="head" stroke="#deff9d" stroke-width="4"/>
+  </g>
+  <path id="return" pathLength="100" d="M120 263H184Q231 263 231 310V396Q231 435 270 435H320"/>
+  <g id="feedback">
+    <use href="#return" stroke="#376771" stroke-width="3"/>
+    <use href="#return" class="tail" stroke="#4adbb6" stroke-width="6"/>
+    <use href="#return" class="head" stroke="#deff9d" stroke-width="4"/>
+  </g>
+  <path id="star" d="M0-31Q3-3 31 0Q3 3 0 31Q-3 3-31 0Q-3-3 0-31"/>
+</defs>
+<style>
+text{font:600 28px Arial,sans-serif;fill:#f7fbff;text-anchor:middle}
+.tail{stroke-dasharray:15 85;opacity:.55}
+.head{stroke-dasharray:4 96;stroke-dashoffset:-12}
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes spark{to{stroke-dashoffset:-112}}
+@keyframes float{50%{transform:translateY(-7px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes ping{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(1.5)}}
+@media(prefers-reduced-motion:no-preference){
+  .tail{animation:travel 2.8s linear infinite}
+  .head{animation:spark 2.8s linear infinite}
+  .unit{animation:float 4s ease-in-out infinite}
+  .orbit{animation:spin 16s linear infinite}
+  .ping{animation:ping 3s ease-out infinite}
+}
+</style>
+<rect width="640" height="560" rx="26" fill="url(#field)"/>
+<rect width="640" height="560" rx="26" fill="url(#grid)"/>
+<g fill="none" stroke-linecap="round">
+  <use href="#bus"/>
+  <use href="#bus" transform="translate(640 0) scale(-1 1)"/>
+  <use href="#feedback"/>
+  <use href="#feedback" transform="translate(640 0) scale(-1 1)"/>
+  <path d="M120 263H520M320 209V435" stroke="#63cfcd" stroke-width="2" stroke-dasharray="3 9"/>
+</g>
+<g transform="translate(320 263)">
+  <circle r="98" fill="url(#halo)"/>
+  <circle class="ping" r="55" fill="none" stroke="#83fddf" stroke-width="2"/>
+  <circle class="orbit" r="55" fill="none" stroke="#caff50" stroke-width="3" stroke-dasharray="38 48.4"/>
+  <circle r="40" fill="#0a2028" stroke="#7edfcf"/>
+  <use href="#star" fill="#d8ff69"/>
+</g>
+<g transform="translate(320 87)" color="#bdfa57">
+  <g class="unit">
+    <use href="#stack"/>
+    <path d="M-30-15 0-30 30-15 0 0ZM-29-6 0 9 29-6" stroke="currentColor" stroke-width="5" fill="none"/>
+  </g>
+  <text y="108">Spec Agent</text>
+</g>
+<g transform="translate(120 255)" color="#54efcf">
+  <g class="unit" style="animation-delay:-1s">
+    <use href="#stack"/>
+    <path d="M-10-28-36-13-10 2M10-28 36-13 10 2" stroke="currentColor" stroke-width="8" fill="none"/>
+  </g>
+  <text y="109">Coding Agent</text>
+</g>
+<g transform="translate(520 255)" color="#87c9ff">
+  <g class="unit" style="animation-delay:-2s">
+    <use href="#stack"/>
+    <g stroke="currentColor" stroke-width="6" fill="none">
+      <ellipse cx="-7" cy="-16" rx="22" ry="12"/><path d="M10-8 31 4"/>
+    </g>
+  </g>
+  <text y="109">Review Agent</text>
+</g>
+<g transform="translate(320 428)" color="#65f6ea">
+  <g class="unit" style="animation-delay:-3s">
+    <use href="#stack"/>
+    <path d="M-28-14-6-2 28-26" stroke="currentColor" stroke-width="8" fill="none"/>
+  </g>
+  <text y="108">Test Agent</text>
+</g>
+</svg>

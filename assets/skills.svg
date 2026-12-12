@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="210" viewBox="0 0 320 210">
+<title>coco-skill-hub</title>
+<defs><radialGradient id="light" cy=".32"><stop stop-color="#caff4b" stop-opacity=".16"/><stop offset="1" stop-color="#caff4b" stop-opacity="0"/></radialGradient></defs>
+<style>
+@keyframes rotate{to{transform:rotate(360deg)}}
+@keyframes twist{50%{opacity:.24;stroke-width:2.6}}
+@media(prefers-reduced-motion:no-preference){
+ .spin{animation:rotate 32s linear infinite}
+ .spin :nth-child(even){animation:twist 5s ease-in-out infinite}
+}
+text{font:600 30px Arial,sans-serif;text-anchor:middle;fill:#f5f9fd}
+</style>
+<rect width="320" height="210" rx="16" fill="#080e14"/>
+<rect width="320" height="210" rx="16" fill="url(#light)"/>
+<path d="M280 26h15v15m0-15-16 16" stroke="#caff4b" stroke-width="3" fill="none"/>
+<g transform="translate(160 67)" stroke="#caff4b" stroke-width="1.6" fill="none"><g class="spin">
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(0.0)"/>
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(7.5)"/>
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(15.0)"/>
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(22.5)"/>
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(30.0)"/>
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(37.5)"/>
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(45.0)"/>
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(52.5)"/>
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(60.0)"/>
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(67.5)"/>
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(75.0)"/>
+<rect x="-32" y="-32" width="64" height="64" rx="13" transform="rotate(82.5)"/>
+</g></g>
+<text x="160" y="151">coco-skill-hub</text>
+<text x="160" y="185" style="font:21px sans-serif;fill:#bfced6">Agent 技能库</text>
+</svg>

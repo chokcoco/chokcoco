@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+  <title>微信公众号</title>
+<style>
+svg {color:#171c22}
+@media (prefers-color-scheme:dark) {svg {color:#ecf2f8}}
+</style>
+<path fill-rule="evenodd" d="M9 2a9 7.5 0 0 0-6.35 12.82L2 18l3.6-1.6q1.5.6 3.3.6C7 11 12 7 17.65 7.5Q16 2 9 2ZM5 7a1.1 1.1 0 1 0 2.2 0A1.1 1.1 0 1 0 5 7Zm6 0a1.1 1.1 0 1 0 2.2 0A1.1 1.1 0 1 0 11 7Z"/>
+<path fill-rule="evenodd" d="M17 9a7 6 0 1 0 2.5 11.6l3 1.4-.65-2.65A7 6 0 0 0 17 9Zm-3.5 4.2a1 1 0 1 0 2 0 1 1 0 1 0-2 0Zm5 0a1 1 0 1 0 2 0 1 1 0 1 0-2 0Z"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+  <title>邮件联系</title>
+<style>
+svg {color:#171c22}
+@media (prefers-color-scheme:dark) {svg {color:#ecf2f8}}
+</style>
+<g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="1.5" y="4" width="21" height="16" rx="3"/><path d="m2 6 10 8L22 6"/></g>
+</svg>

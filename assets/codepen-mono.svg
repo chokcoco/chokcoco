@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+  <title>高级动效合集 · CodePen</title>
+<style>
+svg {color:#171c22}
+@media (prefers-color-scheme:dark) {svg {color:#ecf2f8}}
+</style>
+<path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 1 1 8v8l11 7 11-7V8ZM12 1v8L1 16m22 0L12 9M1 8l11 7 11-7m-11 7v8"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+  <title>技术文章 · 掘金</title>
+<style>
+svg {color:#171c22}
+@media (prefers-color-scheme:dark) {svg {color:#ecf2f8}}
+</style>
+<path d="M12 1l4 3-4 3-4-3zM5.4 6 12 11l6.6-5 2.3 1.8L12 14.6 3.1 7.8ZM2 11.5l10 7.6 10-7.6 2 1.7-12 9.3L0 13.2Z"/>
+</svg>
